@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408">
+<title>低压供电与信号连接，黑线共地</title>
+<rect width="760" height="408" fill="#f0f5f6" rx="15"/>
+<g fill="#183a4b" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-size="15">
+<g fill="none" stroke-width="3.3">
+<path stroke="#c44531" d="M45 101V47H142M217 47H261M346 47H719V141H645M719 141V283H645M464 47V78"/>
+<path d="M45 152V373H681V343H645M681 343V201H645M464 111V373M281 319V373M282 262H342" stroke="#203a49"/>
+<path d="M282 142H406V171H542" stroke="#d75842"/>
+<path d="M282 192H406V313H542" stroke="#ca8821"/>
+<path d="M282 297H342" stroke="#148378"/>
+</g>
+<rect x="17" y="99" width="87" height="57" fill="#fff" stroke="#82969e"/><text x="27" y="122">5V 3A</text><text x="27" y="144">稳压 DC</text>
+<text x="22" y="91" fill="#b2442c">+</text><text x="22" y="180">−</text>
+<rect x="142" y="32" width="75" height="29" rx="4" fill="white" stroke="#c44531"/><text x="151" y="52">2A 熔丝</text>
+<path d="M261 47L335 21" stroke="#c44531" stroke-width="3.2"/><text x="257" y="74">自锁断电</text>
+<rect x="143" y="98" width="139" height="245" rx="9" fill="#22585d"/>
+<g fill="white"><text x="158" y="121" font-weight="bold">Pico / USB</text><text x="161" y="148">GP14　19</text><text x="161" y="197">GP15　20</text><text x="161" y="266">GND　 23</text><text x="161" y="302">GP16　21</text><text x="161" y="326">GND　 18</text></g>
+<path d="M342 262L358 293" stroke="#1b7363" stroke-width="3"/><text x="303" y="247">常开按钮</text>
+<g stroke="#445a64" stroke-width="3"><path d="M446 78H482M446 94H482M464 94V111"/></g>
+<text x="483" y="72" fill="#c44531">+</text><text x="496" y="96">1000 µF / ≥10V</text>
+<g fill="#263d4c"><rect x="542" y="122" width="103" height="98" rx="7"/><rect x="542" y="264" width="103" height="98" rx="7"/></g>
+<g fill="#fff"><text x="558" y="147">A　　　 +</text><text x="558" y="177">拨弦　信号</text><text x="558" y="207">　　　GND</text>
+<text x="558" y="289">B　　　 +</text><text x="558" y="319">抬离　信号</text><text x="558" y="349">　　　GND</text></g>
+<path d="M520 171V136H542V171M520 313V278H542V313" stroke="none" fill="none"/>
+<g fill="#203a49"><circle cx="464" cy="373" r="5"/><circle cx="281" cy="373" r="5"/><circle cx="681" cy="343" r="5"/></g>
+<g fill="#c44531"><circle cx="464" cy="47" r="5"/><circle cx="719" cy="141" r="5"/></g>
+<text x="68" y="396">GND　所有地线同一点汇合　　实心点表示相连，跨线无点不接</text>
+</g></svg>

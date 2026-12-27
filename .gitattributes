@@ -1,0 +1,6 @@
+*.step text eol=lf -diff linguist-generated
+*.csv text eol=lf
+*.py text eol=lf
+*.stl binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,7 @@
+{
+  "device": "F2-01",
+  "setup": "nylon-bench-01",
+  "verified": false,
+  "A": [1470, 1500, 1530],
+  "B": [1470, 1500, 1530]
+}

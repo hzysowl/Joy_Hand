@@ -1,0 +1,1 @@
+session_id,trial,revision,device,setup,fixture,material,pad,servoA_radius_mm,servoB_radius_mm,string_diameter_mm,string_spacing_mm,from_bridge_mm,depth_mm,mic_distance_mm,record_gain,sweep_ms,command_ms,onset_ms,rms_dBFS,status,return_gap_mm,recording,notes

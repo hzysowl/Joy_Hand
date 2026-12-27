@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+docs/iso.json
+docs/exp.json
+Finger2/local/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.env

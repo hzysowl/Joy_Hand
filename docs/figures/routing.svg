@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 615" width="800" height="615">
+<title>双轴指正视图，四路腱绳和首弦方向</title>
+<rect width="800" height="615" rx="17" fill="#f1f6f6"/>
+<defs>
+<pattern id="p" width="33.5" height="33.5" patternUnits="userSpaceOnUse" x="25" y="2"><path d="M33.5 0 H0 V33.5" stroke="#d8e6e6" stroke-width="1" fill="none"/></pattern>
+<g id="motor"><rect x="-16.95" y="-6.2" width="23.2" height="12.4" rx="1.2" fill="#1d3544"/><g stroke="#1e303e" fill="#9caeb4" stroke-width=".7"><circle cx="-19" r="1.6"/><circle cx="8.3" r="1.6"/></g><circle r="4.65" fill="#0e2631"/></g>
+<g id="pin"><circle r="4.6" fill="#cedddd" stroke="#345465" stroke-width=".6"/><path d="M-2 0L-1 1.73H1L2 0L1 -1.73H-1Z" fill="#344956"/></g>
+</defs>
+<rect width="800" height="615" fill="url(#p)"/>
+<g transform="translate(293 337)scale(3.35 -3.35)">
+<path d="M-44 -18H11V34H71V83H-44Z" fill="#355365"/>
+<g fill="#f1f6f6"><circle cx="-35" cy="52" r="2.8"/><circle cx="-5" cy="52" r="2.8"/><circle cx="-35" cy="73" r="2.8"/><circle cx="-5" cy="73" r="2.8"/></g>
+<g fill="#19394c"><circle cx="-32" cy="8.5" r="3.5"/><circle cx="-32" cy="-11.8" r="3.5"/></g>
+<path d="M-20 42L-19.981 -.872" fill="none" stroke="#ddb5fb" stroke-dasharray="2 1" stroke-width="1.7"/>
+<g transform="translate(52 55)"><use href="#motor"/><path d="M0 0H11.7" stroke="#f3ad31" stroke-width="4.5" stroke-linecap="round"/><circle r="1.5" fill="#fff"/></g>
+<g transform="rotate(2.5)">
+<path d="M-40 -5H-8L0 -12 19 -16H66L72 -31H102V10H71L69 22H12L3 10 -8 5H-40Z" fill="#27857c"/>
+<g fill="#124f4d"><circle cx="75.85" cy="-25" r="3"/><circle cx="96.15" cy="-25" r="3"/></g>
+<g transform="translate(38 10)"><use href="#motor"/><path d="M0 0V11.7" stroke="#ec6649" stroke-width="4.4" stroke-linecap="round"/><circle r="1.5" fill="#fff"/></g>
+<path d="M39 -10L86 -14" stroke="#e6bcff" fill="none" stroke-dasharray="2 1" stroke-width="1.6"/>
+<path d="M90 21V-43L88 -60.416A8 8 0 0 0 79.857 -59.128L79.85 -53L82 -35V21A4 4 0 0 0 90 21" fill="#f3dfb8" stroke="#af8557" stroke-width=".35"/>
+<path d="M90 -43L88 -60.416A8 8 0 0 1 93 -53Q93 -47 90 -43" fill="#e7964a"/>
+<circle cx="86" r="6.5" fill="#f3dfb8"/>
+<use href="#pin" x="86"/>
+<g fill="#7d468c" stroke="white" stroke-width=".5"><circle cx="-20" r="1.65"/><circle cx="86" cy="-14" r="1.5"/><circle cx="39" cy="-10" r="1.6"/></g>
+</g>
+<use href="#pin"/>
+<path d="M62 55L61.24 18.69" stroke="#f6b331" fill="none" stroke-width="1.5"/>
+<path d="M38 20H86" transform="rotate(2.5)" stroke="white" stroke-width="2.5"/>
+<path d="M38 20H86" transform="rotate(2.5)" stroke="#da5037" stroke-width="1.45"/>
+<g fill="#113949" stroke="white" stroke-width=".5"><circle cx="-20" cy="42" r="1.55"/><circle cx="62" cy="55" r="1.3"/><circle cx="61.24" cy="18.69" r="1.5"/><circle cx="37.09" cy="21.64" r="1.3"/><circle cx="85.05" cy="23.73" r="1.45"/></g>
+<g fill="#305876" stroke="#fff" stroke-width=".4"><circle cx="85.46" cy="-60.22" r="1.45"/><circle cx="73.96" cy="-60.22" r="1.45"/></g>
+</g>
+<g font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-size="16" fill="#12394a">
+<g fill="none" stroke="#63808b" stroke-width="1.35">
+<path d="M176 93V40H276V93M126 93H74V163H126"/>
+<path d="M226 228H120L107 211H24M177 308H101L82 291H25M294 357V432H209M592 324H670L691 302H777M515 190H594L619 164H772M570 257L628 222H773M498 380L421 437H346M601 504L652 467H773"/>
+<path d="M541 543L490 568H444M579 543L566 576H545"/>
+</g>
+<text x="209" y="31">30</text><text x="45" y="134">21</text><text x="293" y="41">4 × Ø5.6</text>
+<text x="22" y="204" fill="#824b9a">B 回位</text><text x="22" y="283">限位柱</text>
+<text x="203" y="456">O　主轴</text><text x="685" y="294">P　指轴</text>
+<text x="609" y="155" fill="#966015">B　抬离腱</text><text x="618" y="213" fill="#bb3929">A　拨弦腱</text>
+<text x="346" y="462" fill="#824b9a">A　回位</text><text x="653" y="460">固定软垫</text>
+<text x="292" y="123" fill="#fff">01　背板</text><text x="327" y="318" fill="#fff">02</text>
+<text x="640" y="97" font-size="14">+Y 离开面板</text><path d="M607 94V46M601 53L607 46L613 53" stroke="#27776c" fill="none" stroke-width="2.5"/>
+<text x="385" y="586">二弦</text><text x="507" y="589">一弦</text>
+<path d="M618 543H750L740 535M750 543L740 551" stroke="#d6492c" fill="none" stroke-width="3"/>
+<text x="622" y="572">+X 拨向外侧</text>
+<text x="28" y="510" font-size="15">正视　沿弦看向背板</text><text x="28" y="541" font-size="15">A = 0°　 B = 2.5°</text><text x="28" y="572" font-size="14">网格 10 mm　弦截面放大</text>
+</g></svg>

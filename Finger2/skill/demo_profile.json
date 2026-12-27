@@ -1,0 +1,42 @@
+{
+  "source": "demo",
+  "approved": false,
+  "device": "F2-01",
+  "setup": "nylon-bench-01",
+  "calibration": [
+    [
+      1470,
+      1500,
+      1530
+    ],
+    [
+      1470,
+      1500,
+      1530
+    ]
+  ],
+  "latency_measured": false,
+  "levels": {
+    "p": {
+      "sweep_ms": 240,
+      "clean": 9,
+      "rms_dBFS": -36.0,
+      "mad_dB": 0.29,
+      "latency_ms": 0
+    },
+    "m": {
+      "sweep_ms": 180,
+      "clean": 10,
+      "rms_dBFS": -29.71,
+      "mad_dB": 0.58,
+      "latency_ms": 0
+    },
+    "f": {
+      "sweep_ms": 120,
+      "clean": 10,
+      "rms_dBFS": -25.14,
+      "mad_dB": 0.43,
+      "latency_ms": 0
+    }
+  }
+}

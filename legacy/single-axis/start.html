@@ -1,0 +1,229 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一双手，三种触弦与触键动作｜从古典吉他开始</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f2ed;color:#21393a;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;margin:0 auto;max-width:1050px;padding:26px 17px}header,section{padding:23px 30px;border:1px solid #dde2dd;border-radius:15px;background:#fff;margin-bottom:16px}header{background:#143c3a;color:#fff}h1{font-size:clamp(24px,4vw,35px);margin:0 0 8px}h2{font-size:22px;margin:0 0 8px}p,ul,ol{margin:8px 0}li{padding:2px 0}b,h3{color:#106455}h3{font-size:17px;margin-bottom:5px}a{color:#116854}header small{color:#b0dfca;letter-spacing:2px;font-weight:600}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:9px;border-bottom:1px solid #e1e8e4;vertical-align:top;text-align:left}td:first-child{font-weight:650;min-width:65px}th{background:#eaf2ef}.note{background:#fcf4e6;color:#80460f;border-radius:8px;padding:12px}svg{display:block;width:100%;height:auto}svg text{font:17px system-ui;fill:#254944}.block{border-radius:10px;background:#f6f8f7;padding:8px}code{overflow-wrap:anywhere;background:#ecf4f2;padding:3px}a{overflow-wrap:anywhere}nav{margin-top:12px;display:flex;flex-wrap:wrap;gap:15px}nav a{color:#b9ebd9;font-size:14px} @media(max-width:660px){body{padding:10px 7px}header,section{padding:15px 13px}td,th{padding:7px 4px;font-size:14px}.block{overflow:auto}.block svg{min-width:680px}}@media print{body,section,header{background:white;color:black;padding:0;border:none}nav{display:none}svg,tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}a{color:black}}
+</style>
+<header><small>ONE HAND DESIGN　 /　01　 /　原型研究</small>
+<h1>同一根手指，从拨响一根弦开始</h1>
+<p>固定的软指腹和硬指甲，依靠姿态改变接触区域。先验证拨弦的音色、轻重和回程，再决定是否复制成五指。打印包包含一个食指末端的单轴试件，未经过实物验证。</p>
+<nav><a href="#cad">打印与装配</a><a href="#motion">动作与驱动</a><a href="#study">12 周实验</a><a href="#hands">走向三种乐器</a></nav></header>
+<section id="cad"><h2>01　先做材料和几何试验</h2>
+<p>指尖与弦的接触要足够稳定，拨完又要能干净释放。固定软垫承担按键、按弦、持物时的顺应接触。背侧圆弧与指骨一体，打磨后用来试验拨弦的离弦音色。两块材料一次粘接，换乐器时始终保留。几何效果取决于实际打印和打磨。</p>
+<div class="block"><svg viewBox="0 0 890 370" role="img" aria-label="单轴食指试件侧视和装配尺寸">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6" fill="#406760"/></marker></defs>
+<g transform="translate(280 178) scale(7 -7)">
+<path d="M-21 -4H43L60.4162 -2 A8 8 0 0 1 59.128 6.142L53 6.15L35 4H-21 A4 4 0 0 1 -21 -4" fill="#28706a"/>
+<circle r="6.5" fill="#28706a"/>
+<path d="M43 -4L60.4162 -2 A8 8 0 0 0 53 -7 Q48 -7 43 -4" fill="#df913f"/>
+<circle cx="-20" r="1.2" fill="white"/><circle cx="-14" r="1.2" fill="white"/>
+<rect x="-11" y="-9" width="22" height="23" fill="#87a7ba" opacity=".42" stroke="#517491" stroke-width=".23"/>
+<rect x="-11" y="14" width="22" height="6" fill="#65849d"/>
+<circle r="1.75" fill="white" stroke="#32566a" stroke-width=".36"/>
+</g>
+<g stroke="#406760" fill="none" stroke-width="1.4">
+<path d="M140 164V90" marker-end="url(#arr)"/><path d="M280 198V267H228"/><path d="M358 55H429"/>
+<path d="M693 145L730 96H856"/><path d="M646 221L680 261H805"/>
+<path d="M280 284V340M707 201V340"/><path d="M280 314H707" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M440 186L538 186" stroke="white"/><path d="M757 150Q770 194 748 230" marker-end="url(#arr)"/>
+</g>
+<text x="24" y="60">拉索向背侧</text><text x="20" y="224">尾孔 Ø2.4</text><text x="438" y="61">固定座（半透明为轴耳）</text>
+<text x="726" y="81">一体硬指甲</text><text x="718" y="286">固定软指腹</text>
+<text x="98" y="273">主轴孔 Ø3.5</text><text x="775" y="196">屈曲</text><text x="415" y="302">轴到最远端 61 mm</text>
+<text x="25" y="356" style="font-size:14px">侧视示意 · 弦平行铰轴，垂直图面 · 尺寸以 STEP 为准 · 图中未画轴、拉索、复位件</text>
+</svg></div>
+<h3>打印清单与尺寸</h3>
+<p>STL 不携带单位，按毫米、100% 比例导入，不要自动缩放。建议先用 0.4 mm 喷嘴、0.16–0.20 mm 层高、4 道外壁，按材料调整。随包的 STEP 是三件组合体，便于二次设计。若仅需打印，不用安装 Python。</p>
+<table><tr><th>零件</th><th>打印方法和要点</th></tr>
+<tr><td>00 孔规</td><td>先打印。36 × 11 × 3 mm。带缺角的一端朝左、缺口朝下，从左到右依次是 3.2、3.4、3.6、3.8 mm。检查 3 mm 光轴配合，横孔和竖孔可能不同。</td></tr>
+<tr><td>01 指骨</td><td>硬材 PLA 或 PETG，86 × 13 × 9 mm，侧面平放。轴心距尾端 25 mm。尾部两孔分别距轴心 20 和 14 mm，可连接拉线和回位弹性件。</td></tr>
+<tr><td>02 指腹</td><td>建议 TPU 85–95A 作为起步试样，约 17.4 × 5 × 9 mm，侧面平放。硬 TPU 的手感与指肉差别较大。若只有硬料，可先用纸板描出侧面轮廓，裁磨一块闭孔软垫再永久粘接。硬料打印的 02 仅用于试装。</td></tr>
+<tr><td>03 轴座</td><td>22 × 18.2 × 29 mm，已按横梁着床摆放。检查横向轴孔桥接质量。开口 10.2 mm，指骨宽 9 mm。背面两个 Ø3.6 安装孔中心距 14 mm，连接独立小支架。支架自备。</td></tr></table>
+<h3>装配顺序</h3>
+<ol><li>另备 3 mm 光滑销轴配防脱件，或光杆段覆盖转动面的 M3 螺钉配锁紧螺母，参考长度 25 mm。另备两片约 0.4 mm 尼龙垫片、拉线和弱弹性回位件。先空装并测量实际间隙。不要拧紧到夹死轴耳。</li>
+<li>拆下指骨，处理打印毛刺。02 的长直面贴合 01 指尖下方斜面。先干配，核对两侧齐平。按材料厂商建议选择适用于两种材料的柔性胶，先用边角料验证粘接，完全固化再使用。</li>
+<li>指甲和软硬交界处用细砂纸渐进修整，测试时避免留胶脊。用废尼龙弦从多个角度轻扫，触感连续、无钩挂、无掉粉后再装机。粘接缝容易挂弦，若有台阶必须返工。</li>
+<li>先装轴座，再按轴耳、垫片、指骨、垫片、另一轴耳穿轴。系线后先手动拉动。拉线固定点、导向位置、回位件与机械限位根据实际安装另配；拉线不要磨轴耳。软垫始终朝掌侧。</li></ol>
+<p class="note">只有三件打印件与孔规，不含电机座、全手、指甲涂层、弓夹或琴体固定件。CAD 已检查零件有效性、STL 封闭边和无载刚体在 ±15° 内每隔 1° 的干涉。这个范围没有机械限位功能。未验证 FDM 配合、材料粘接、疲劳寿命、离弦和持弓能力。</p>
+</section>
+<section id="motion"><h2>02　先解决离弦，再买第二个电机</h2>
+<p>把琴平放并支撑好。轴座固定在独立的桌面架上，让转轴近似平行琴弦，手指朝弦面伸下，屈曲时横跨琴弦。先用远离琴面的独立废弦或纸线试摆。不要把打印件夹在面板、琴桥或琴颈上，先设置独立的下行硬限位和防坠绳。所有尖角、紧固件和电机都不能碰琴体。</p>
+<ol><li><b>预定位。</b> 从第一弦外侧空隙接近，先用手拨一遍熟悉阻力。起步只用第一根尼龙高音空弦，避开缠绕弦，选择固定的拨弦点并记录到琴桥的距离。</li>
+<li><b>接触与释放。</b> 从几乎不吃弦开始，以垫片微调架高或倾角。观察弦从指腹滑向圆弧边缘再脱离，方向不对就调整接触角。拨弦深度、速度、位置和软硬过渡会共同影响音量和音色。</li>
+<li><b>回程。</b> 先手动抬离整个指座，确认与弦分开，再松线复位。若回原路会二次拨弦，内置第二个自由度负责退让，形成一条闭合回程轨迹。最终应由手指或腕实现退让。试验架只提供支承与定位。</li></ol>
+<h3>从一次手拨测量推导电机选择</h3>
+<p>先用小量程测力计或弹簧秤在废弦上测策略所需的峰值力 F。若力垂直指杆，关节力矩近似 F × 0.061 m。以 1 N 为例，约 0.061 N·m。尾孔有效力臂若为 20 mm，拉线需约 3.05 N；卷线轮半径若为 8 mm，理想电机输出约 0.0244 N·m。这里只是换算示例，实际要加回位力、摩擦、加速和力臂变化。先用手测量所需行程，依据带载速度与持续力矩选择执行器。不要按堵转力矩连续工作。</p>
+<p>绕 20 mm 尾孔转 5°，近似拉线行程 1.75 mm，指端圆弧约 5.3 mm。数值不是吃弦深度。绳长、角度、弹性与回差先做标定。第一版可用一台能回读位置和设置速度上限的小型总线舵机，配独立限流供电和急停。第二轴优先做抬离。缓慢限位标定后再提高速度，不靠电机电流直接推断弦力。</p>
+<p><b>动作流程</b>　靠近 → 接触 → 带弦 → 释放 → 抬离 → 复位。任一步超时、位置卡住或超出限力范围就停止试验。日志按时间记录指令、关节角、电流、释放时刻和音频。同步实际起音，而非只看舵机开始转动的时刻。</p></section>
+<section id="study"><h2>03　十二周，以古典吉他为主线</h2>
+<p>假设每周 10–12 小时，自备电脑、古典吉他和打印机。前两周不采购电机。如果到第 5 周仍难稳定离弦，就把三个月目标缩到一根弦的重复性与音乐表现。独立研究允许记录失败，不承诺自动演奏完整曲目。</p>
+<table><tr><th>周</th><th>动手任务与学习重点</th><th>检查点</th></tr>
+<tr><td>1</td><td>自己用食指对第一弦做不靠弦奏法。录轻、中、重各 10 次。手机固定，视频观察入弦和离弦。</td><td>记录人手基线和房间噪声，试下方分析工具。</td></tr>
+<tr><td>2</td><td>先打印孔规与指骨，试装固定软垫和指座。学习转动副、公差与拉索预紧。</td><td>手拉可复位。废弦来回轻扫无刮伤，软垫无翘边。</td></tr>
+<tr><td>3</td><td>桌面架定位。找一条由指腹向硬圆弧平滑过渡的拨弦路径，摄影记录角度与深度。</td><td>手动拨 20 次，记录挂弦、邻弦误触和复拨。挂弦先修结构。</td></tr>
+<tr><td>4</td><td>按测得阻力、行程和带载速度选择电机，单轴低速驱动，手动抬离。学习限位、加减速和拉索回差。</td><td>录制电机空行程噪声和有弦音频，确认检测到的是琴声。</td></tr>
+<tr><td>5</td><td>补上抬离轴，形成接近与回程不同路径。若暂无第二轴，保留人工抬离，记录人工介入。</td><td>目标为 30 次中至少 27 次干净单音且无卡滞；记录实际值。</td></tr>
+<tr><td>6</td><td>固定拨弦点和姿态，在安全范围内取 3 档进入深度、3 档速度，各做 5 次，顺序打乱。</td><td>45 次记录。每格报告音量中位数、离散度和失败数，留意音色变化。</td></tr>
+<tr><td>7</td><td>从已测动作中挑选三档，建立目标响度到动作的查表控制。记录命令到起音的延迟。</td><td>新录 30 次。建议相邻档中位数差至少 3 dB，同档四分位距不超过 2 dB，干净单音率至少 90%。</td></tr>
+<tr><td>8</td><td>做离线进化搜索。每个候选只含进入深度和拨弦速度，先在测量表插值模型中探索，越界方案丢弃。</td><td>比较查表、同预算随机搜索和进化搜索。评估真实琴弦上的候选前，先低速验证轨迹。</td></tr>
+<tr><td>9</td><td>以相同单弦 8 个音实现机械版和乐句版。先只换强弱，再加入节奏与句尾留白。</td><td>保留未剪辑录音，打乱 A/B 顺序，询问听者能否辨认想要突出的重音与收束。</td></tr>
+<tr><td>10</td><td>换一天、复位支架后重测，保留琴弦、调音、话筒位置和增益。检查回差与软垫磨损。</td><td>复测每档 10 次，报告跨天偏移；若变差，检验少量重新标定能否恢复。</td></tr>
+<tr><td>11</td><td>同一指头不改装，在桌上按弹簧键或借带力度 MIDI 输出的键盘。若进度超前，为原型做一个可对掌拇指。</td><td>键盘按键是否用指腹、是否及时抬起。没有真实键盘就只报告按压行程，不能宣称已会弹钢琴。</td></tr>
+<tr><td>12</td><td>用预留曲线做最终测试，发布 CAD 改动、日志、失败样例及同一套手指的演示。</td><td>90 秒视频、一页图表、简短报告。下一版优先解决拇指对掌、腕部或测力中最大的短板。</td></tr></table>
+<h3>怎么让优化器真正有用</h3>
+<p>研究问题可以定为「同一固定指尖在重新安装后，能否用少量试拨恢复既定的三档声音？」先记录哪种速度和深度能产生稳定的声音。对每一个目标，进化和随机搜索各给 4 代 × 6 个候选的相同模拟评估预算。保留两名较优候选进行小范围变异，与等预算的随机样本比较；先排除任何不安全姿态。对预测最好的动作各做相同次数真实复测，同时保留查表基线。插值只在已有样本覆盖范围内使用。小参数空间中查表可能更好，这同样是结论。</p>
+<p>动作优先满足不挂弦、不复拨和不碰邻弦，其次尽量减小目标与实测响度之差，最后比较时序偏差。把模拟查询、实物试拨和失败次数分开统计。建立自优化闭环时，用真实录音更新下一轮动作表；只生成一条预编排轨迹不能算自优化。</p>
+<h3>第一个乐句</h3>
+<p>同一根空弦，每拍一个音。A 版 8 次等强、每次相隔 750 ms。B 版依次轻、轻、中、重、中、中、轻、轻，先保持等间隔。C 版沿用 B 版的力度，7 段音间间隔改为 750、740、720、750、770、810、900 ms。比较 A/B 与 B/C。首尾静音、音色和执行器噪声要保留。听感评价应和响度重复性分开记录。下方的工具只用于慢速标定，不用于判断快速乐句。</p><div class="buttons"><button data-demo="A">试听 A　等强等时</button><button data-demo="B">试听 B　有强弱</button><button data-demo="C">试听 C　强弱与缓急</button><button id="stop">停止</button></div><p id="phrase" class="tip">浏览器轻声合成的节奏示范，音高约 330 Hz，非实物录音。三段的最大振幅相同。请用舒适的低音量试听。</p></section>
+<section id="hands"><h2>04　同一双手怎样跨过三种乐器</h2>
+<table><tr><th>场景</th><th>同一只手如何接触</th><th>音乐表现与传感</th></tr>
+<tr><td>古典吉他</td><td>右手食中指独立交替、拇指能跨弦。左手指尖在品丝后方按弦，拇指提供支承，需独立换把。先只做右手，左手可由人代劳。</td><td>控制弦释放前的位移、方向、速度、拨弦点和止音。用录音评估响度、起音时刻、杂音和音色。</td></tr>
+<tr><td>钢琴</td><td>转向指腹落键，硬指甲不能先撞键。手指需分别屈伸、独立抬起，腕部重定位，横向展指决定和弦跨度。</td><td>优先控制触键速度曲线、起音时刻、连断和声部平衡。声学钢琴击弦后继续加压通常不能让该音变响。数字琴可用 MIDI Note On velocity 与音频做标定。</td></tr>
+<tr><td>小提琴</td><td>拇指弯曲对掌，中指与无名指托控，食指调节传力，小指辅助平衡。手指直接拿弓。先徒手抓轻质圆杆，在软垫上方验证滑移，然后才考虑真实弓。</td><td>臂负责长行程，腕与前臂控制方向、换弦与姿态，手指调节力。需协同运弓速度、法向力和弓弦接触点。左手还需无品音准和揉弦，先从一根空弦的长音开始。</td></tr></table>
+<p>最终保留同一双手，手指材料与驱动都不随乐器更换。可改变关节目标、腕部姿态和软件参数。乐器本身先用普通支撑摆稳；若要求手持小提琴、自己拿起和放下弓，还要另做身体支撑及抓取研究。测试时手指座只承担手掌与腕的定位。</p>
+<h3>进一步阅读</h3>
+<p><a href="https://www.classicalguitarcorner.com/right-hand-technique/">古典吉他音色与指甲</a> · <a href="https://www.thisisclassicalguitar.com/right-hand-technique-for-classical-guitar/">右手姿势示范</a> · <a href="https://github.com/google-research/robopianist">RoboPianist 钢琴仿真</a> · <a href="https://midi.org/summary-of-midi-1-0-messages">MIDI 消息</a> · <a href="https://euphonics.org/9-3-how-a-violinist-can-go-wrong-schellengs-diagram/">运弓参数与可发声范围</a> · <a href="https://v2-adv.leaphand.com/">LEAP Hand V2 Advanced 软硬组合结构</a> · <a href="https://github.com/orcahand/orca_core">ORCA 手部驱动与标定</a></p></section>
+<style>
+input,button,select{font:inherit;color:inherit;border:1px solid #bccfc8;padding:5px 9px;border-radius:6px;max-width:100%;background:white}button{cursor:pointer;background:#18574f;color:white}button:disabled{opacity:.5;cursor:default}input[type=number]{width:86px}.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0}.scroller{overflow:auto;max-height:440px}#trialTable{white-space:nowrap}#trialTable thead{position:sticky;top:0}#trialTable td{padding:4px 8px}#order{font-variant-numeric:tabular-nums;color:#10524a;word-spacing:8px}.tip{font-size:14px;color:#526960}.audioBars{display:flex;gap:2px;align-items:flex-end;height:135px;border-bottom:1px solid #c8d2cd;margin:12px 0 6px}.audioBars>div{flex:1;text-align:center;min-width:4px;color:white;font-size:12px;border-radius:4px 4px 0 0}.audioBars>div.bad{background:#c6c9ca!important}audio{max-width:100%}
+</style>
+<section id="measure"><h2>05　离线工具 ｜ 把一次试拨变成可比较的记录</h2>
+<p>按下面顺序，在一条连续录音中每隔 2 秒拨一次同一根弦，共 30 次。提前约 1 秒开始录，最后留 1 秒静音。每次拨完约 0.6 秒后人工止音。麦克风固定、关闭自动增益和降噪，节拍用耳机或无声计时。先录自己的手，后录机械手，分别保存。</p>
+<div class="block"><b>10 组，每组三个音，顺序固定</b><div id="order"></div></div>
+<div class="buttons"><input type="file" id="file" accept="audio/*,.wav,.mp3,.m4a"><button id="demo">加载合成自检</button><button id="plan">下载动作记录表</button></div>
+<audio id="player" controls hidden></audio>
+<div class="buttons"><label>首音约在 <input type="number" step="0.05" min="0.55" max="10" value="1" id="start"> 秒</label><label>间隔 <input type="number" step=".01" min="1.2" max="6" value="2" id="period"> 秒</label><button id="go" disabled>重新分析</button><button id="export" disabled>导出结果 CSV</button></div>
+<p class="tip">在电脑浏览器打开本地文件，优先使用 WAV。只读第一声道，不上传。用首音前至少半秒的安静背景估计底噪，逐槽查找目标时刻 ±0.35 秒内第一个高于底噪 12 dB 的 10 毫秒音频块。对随后 20–200 毫秒做 RMS 电平比较。起音偏差相对手填时间格，包含录音起点误差。该工具不会识别音高、邻弦、复拨或电机声，请回听后人工标记。</p>
+<p id="status" class="note" aria-live="polite">可先加载合成自检，学习读数。合成值不属于硬件数据。</p>
+<div id="overview"></div>
+<div class="scroller"><table id="trialTable"></table></div>
+<p class="tip">dBFS 是数字录音电平，不是绝对声压、指尖力或情感评分。削波、漏检和手动标记的失败不纳入有效电平统计，仍计入试验总数。各档只有 10 次，不能凭一次通过就断言长期可靠。合成自检的曲线只用于验证程序。</p>
+</section>
+<script>
+const $=id=>document.getElementById(id);
+const order='轻中重 重轻中 中重轻 中轻重 重中轻 轻重中 轻中重 中重轻 重轻中 轻重中'.split(' ');
+const labels=order.join('').split('');
+$('order').textContent=order.map((s,i)=>(i*3+1)+'·'+s).join('  ');
+const levels=['轻','中','重'], palette=['#628a96','#167265','#b56731'];
+let samples=null,sr=0,src='',rows=[],oldURL=null;
+function download(name,items){
+ const link=document.createElement('a');
+ const u=URL.createObjectURL(new Blob(['\uFEFF',items.map(x=>x.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ link.href=u;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
+}
+$('plan').onclick=()=>download('30-plucks.csv',[['trial','level','angle_deg','depth_mm','speed_deg_s','pluck_point_mm_from_bridge','command_ms','actual_note_ms','outcome','notes'],...labels.map((x,i)=>[i+1,x,'','','','','','','',''])]);
+const db=x=>20*Math.log10(Math.max(1e-6,x));
+function rms(begin,end){
+ let start=Math.max(0,Math.round(begin*sr)),last=Math.min(samples.length,Math.round(end*sr)),sum=0;
+ if(last<=start)return 0;
+ for(let i=start;i<last;i++)sum+=samples[i]**2;
+ return Math.sqrt(sum/(last-start));
+}
+function reset(){
+ samples=null;rows=[];$('overview').innerHTML=$('trialTable').innerHTML='';
+ $('go').disabled=$('export').disabled=true;
+ $('player').pause();$('player').hidden=true;
+ if(oldURL){URL.revokeObjectURL(oldURL);oldURL=null;}
+}
+function analyze(){
+ let first=Number($('start').value),period=Number($('period').value);
+ if(!samples)return;
+ if(!$('start').checkValidity()||!$('period').checkValidity()||first<.55||period<1.2){
+  $('status').textContent='请检查首音时刻和间隔，首音最早 0.55 秒，间隔最短 1.2 秒。';return;
+ }
+ let duration=samples.length/sr;
+ const noise=db(rms(.02,Math.min(.50,first-.38)));
+ const threshold=Math.max(-65,noise+12);
+ rows=labels.map((level,i)=>{
+  const expected=first+i*period;
+  let onset=null;
+  for(let j=-35;j<=35;j++){
+    const t=expected+j*.01;
+    if(t+.2>duration)break;
+    if(db(rms(t,t+.01))>=threshold){onset=t;break}
+  }
+  if(onset===null)return {level,expected,status:expected+.2>duration?'时长不足':'漏检'};
+  let peak=0;
+  for(let k=Math.round(onset*sr);k<Math.round((onset+.2)*sr);k++)peak=Math.max(peak,Math.abs(samples[k]));
+  return {level,expected,onset,offset:Math.round((onset-expected)*1000),value:db(rms(onset+.02,onset+.20)),status:peak>=.99?'疑似削波':'待听'};
+ });
+ $('status').textContent=src+'　时长 '+duration.toFixed(2)+' 秒，底噪约 '+noise.toFixed(1)+' dBFS。'+(src==='合成自检'?'以下是测试信号。':'电机噪声可能误触发，回听后请在末列标注。重新分析会清空手工标注。');
+ $('go').disabled=$('export').disabled=false;
+ $('trialTable').innerHTML='<thead><tr><th>次序</th><th>目标</th><th>起音 s</th><th>偏差 ms</th><th>电平 dBFS</th><th>回听与标记</th></tr></thead><tbody>'+rows.map((r,i)=>{
+ let choices=r.status==='待听'?['待听','干净','复拨','邻弦','杂音','误检','漏拨']:[r.status];
+ return '<tr><td>'+(i+1)+'</td><td>'+r.level+'</td><td>'+(r.onset?.toFixed(3)??'—')+'</td><td>'+(r.offset??'—')+'</td><td>'+(r.value?.toFixed(2)??'—')+'</td><td>'+(oldURL?'<button data-i="'+i+'">听</button> ':'')+'<select aria-label="第'+(i+1)+'次标记" data-i="'+i+'">'+choices.map(v=>'<option>'+v+'</option>').join('')+'</select></td></tr>'
+ }).join('')+'</tbody>';
+ for(let s of document.querySelectorAll('select[data-i]'))s.onchange=()=>{rows[+s.dataset.i].status=s.value;summary()};
+ for(let b of document.querySelectorAll('button[data-i]'))b.onclick=()=>{const a=$('player');a.currentTime=Math.max(0,rows[+b.dataset.i].expected-.48);a.play().catch(()=>{});};
+ summary();
+}
+function valid(r){return r.status==='干净'||r.status==='待听'}
+function quant(arr,q){
+ const t=arr.slice().sort((a,b)=>a-b),p=q*(t.length-1),lo=Math.floor(p);
+ return t[lo]+(t[Math.ceil(p)]-t[lo])*(p-lo)
+}
+function summary(){
+ const n=rows.filter(r=>r.status==='干净').length;
+ let pending=rows.filter(r=>r.status==='待听').length;
+ let html='<div class="audioBars">'+rows.map(r=>'<div class="'+(valid(r)?'':'bad')+'" style="background:'+palette[levels.indexOf(r.level)]+';height:'+Math.max(4,((r.value??-70)+70)/70*100)+'%" title="'+r.level+' '+r.status+'">'+r.level+'</div>').join('')+'</div>';
+ html+='<small>左到右为 30 次，柱高从 −70 dBFS 起算，灰色为异常。已确认干净 '+n+' / 30，待听 '+pending+' 次。</small>';
+ html+='<table><tr><th>目标</th><th>纳入次数</th><th>中位 dBFS</th><th>四分位距 dB</th></tr>';
+ for(let level of levels){
+  let v=rows.filter(r=>r.level===level&&valid(r)).map(r=>r.value);
+  html+='<tr><td>'+level+'</td><td>'+v.length+' / 10</td><td>'+(v.length?quant(v,.5).toFixed(2):'—')+'</td><td>'+(v.length>=4?(quant(v,.75)-quant(v,.25)).toFixed(2):'—')+'</td></tr>';
+ }
+ $('overview').innerHTML=html+'</table><p class="tip">'+(pending?'暂计入待听样本。回听并确认后再报告干净率和各档电平。':'已剔除异常样本的电平。')+'</p>';
+}
+$('demo').onclick=()=>{
+ reset();src='合成自检';sr=16000;samples=new Float32Array(61*sr);
+ labels.forEach((l,i)=>{
+   const amp=[.08,.16,.32][levels.indexOf(l)];
+   for(let k=0;k<sr*.7;k++)samples[(1+2*i)*sr+k]=amp*Math.sin(2*Math.PI*329.63*k/sr)*Math.exp(-4*k/sr);
+ });
+ $('start').value=1;$('period').value=2;analyze()
+};
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ reset();$('status').textContent='正在本地解码…';$('demo').disabled=true;$('file').disabled=true;
+ let ctx;
+ try{
+  if(f.size>50000000)throw new Error('请用小于 50 MB 的短录音。');
+  ctx=new (window.AudioContext||window.webkitAudioContext)();
+  const data=await ctx.decodeAudioData(await f.arrayBuffer());
+  samples=data.getChannelData(0).slice();sr=data.sampleRate;src='本地录音';oldURL=URL.createObjectURL(f);
+  $('player').src=oldURL;$('player').hidden=false;analyze();
+ }catch(err){$('status').textContent='读取失败。请尝试 50 MB 内的 WAV 录音。'}
+ finally{if(ctx)ctx.close();$('demo').disabled=$('file').disabled=false;e.target.value=''}
+};
+$('export').onclick=()=>download('pluck-results.csv',[['source','trial','target','slot_s','onset_s','offset_ms','rms_dBFS','status'],...rows.map((r,i)=>[src,i+1,r.level,r.expected.toFixed(3),r.onset?.toFixed(3)??'',r.offset??'',r.value?.toFixed(2)??'',r.status])]);
+$('go').onclick=analyze;
+document.querySelector('nav').insertAdjacentHTML('beforeend','<a href="#measure">录音分析</a>');
+
+let toneContext=null;
+const phraseMsg=$('phrase').textContent;
+function stopDemo(){
+ if(toneContext){toneContext.close();toneContext=null;}
+ $('phrase').textContent=phraseMsg;
+}
+$('stop').onclick=stopDemo;
+for(const btn of document.querySelectorAll('[data-demo]'))btn.onclick=async()=>{
+ stopDemo();$('player').pause();
+ const ctx=new (window.AudioContext||window.webkitAudioContext)();
+ toneContext=ctx;await ctx.resume();if(toneContext!==ctx)return;
+ const v=btn.dataset.demo;
+ const gaps=v==='C'?[750,740,720,750,770,810,900]:Array(7).fill(750);
+ const strengths=v==='A'?Array(8).fill(1):[.32,.32,.59,1,.59,.59,.32,.32];
+ $('phrase').textContent='正在试听 '+v+'，电脑合成音。可随时停止或切换版本。';
+ let at=ctx.currentTime+.08;
+ for(let i=0;i<8;i++){
+   for(let k=1;k<=5;k++){
+     let osc=ctx.createOscillator(),g=ctx.createGain();
+     osc.frequency.value=329.63*k;osc.connect(g);g.connect(ctx.destination);
+     g.gain.setValueAtTime(0,at);
+     g.gain.linearRampToValueAtTime(.092*strengths[i]/(k*k),at+.004);
+     g.gain.exponentialRampToValueAtTime(.000008,at+.9/Math.sqrt(k));
+     osc.start(at);osc.stop(at+.94);
+   }
+   at+=(gaps[i]||0)/1000;
+ }
+ setTimeout(()=>{if(toneContext===ctx)stopDemo()},(at-ctx.currentTime+1)*1000);
+};
+</script></html>

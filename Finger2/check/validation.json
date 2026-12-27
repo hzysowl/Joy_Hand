@@ -1,0 +1,62 @@
+{
+  "motion_min_gap_mm": {
+    "string_xy_mm": [
+      85.45926984186838,
+      -60.2162264050393
+    ],
+    "pluck": [
+      -0.4,
+      2.352
+    ],
+    "lift": [
+      0.979,
+      11.33
+    ],
+    "return": [
+      5.595,
+      9.008
+    ],
+    "lower": [
+      1.058,
+      2.352
+    ]
+  },
+  "STL_and_STEP": {
+    "00_coupon": {
+      "triangles": 3108,
+      "volume_mm3": 5220.89,
+      "oriented_paired_edges": true
+    },
+    "01_frame": {
+      "triangles": 7272,
+      "volume_mm3": 40946.63,
+      "oriented_paired_edges": true
+    },
+    "02_lift": {
+      "triangles": 6580,
+      "volume_mm3": 20491.36,
+      "oriented_paired_edges": true
+    },
+    "03_finger": {
+      "triangles": 3096,
+      "volume_mm3": 6368.26,
+      "oriented_paired_edges": true
+    },
+    "04_pad": {
+      "triangles": 204,
+      "volume_mm3": 447.88,
+      "oriented_paired_edges": true
+    },
+    "05_O_spacer_3": {
+      "triangles": 1440,
+      "volume_mm3": 188.92,
+      "oriented_paired_edges": true
+    },
+    "06_P_spacer_5": {
+      "triangles": 1440,
+      "volume_mm3": 314.87,
+      "oriented_paired_edges": true
+    },
+    "step_solids": 10
+  }
+}

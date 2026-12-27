@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Joy Hand · 双自由度拨弦指装配与试验手册</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#e6eeee;color:#173649;font:10.5pt/1.58 "Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+section{background:white;position:relative;width:210mm;height:296.7mm;padding:13mm 15mm 16mm;margin:7mm auto;break-after:page}
+section:last-of-type{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:9pt;font-weight:600;color:#416472;letter-spacing:.09em}
+header{padding-bottom:3mm;border-bottom:1.5px solid #234559}
+header b{color:#15776d}footer{position:absolute;bottom:9mm;left:15mm;right:15mm;padding-top:2.5mm;border-top:1px solid #d7e2e3;font-size:8.3pt}
+h1,h2,h3,p,ul,ol{margin:0}
+h1{font-size:29pt;line-height:1.4;letter-spacing:-.025em}
+h2{font-size:21pt;line-height:1.45;letter-spacing:-.025em;margin:4mm 0 2.5mm}
+h3{font-size:12.5pt;color:#116d64;margin:4mm 0 1mm}
+p+p{margin-top:2mm}ol,ul{padding-left:5.5mm}li{padding-left:1mm}li+li{margin-top:1.6mm}
+strong,b{font-weight:700}
+small,.sub{font-size:9pt;line-height:1.6;color:#496774}
+.mono,code,pre{font:9.3pt/1.55 "DejaVu Sans Mono",monospace}
+code{padding:.15em .25em;background:#edf3f3;color:#165955;border-radius:3px}
+pre{padding:3mm 4mm;border-radius:2mm;color:#fff;background:#19394b;margin:3mm 0;white-space:pre-wrap}
+.note,.warn{border-left:3px solid #1c8274;background:#edf7f5;padding:2.8mm 3.5mm;margin-top:3.5mm;font-size:9.8pt}
+.warn{border-left-color:#df723d;background:#fff3e8;color:#623c2a}
+table{width:100%;border-collapse:collapse;font-size:9.6pt;line-height:1.48;margin-top:3mm}
+th,td{text-align:left;padding:2.1mm 2.4mm;vertical-align:top;border-bottom:1px solid #dce6e7}
+th{background:#24495c;color:white;font-weight:500}
+tr:nth-child(odd) td{background:#f2f6f6}
+td:first-child{white-space:nowrap;color:#156b65;font-weight:600}
+.lean td,.lean th{padding:1.6mm 2mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.cols p{font-size:10pt}
+img{display:block;width:100%}
+.banner{display:flex;justify-content:space-between;gap:3mm;margin:3mm 0}
+.banner div{flex:1;border-top:2px solid #32776d;padding-top:1.5mm}
+.banner strong{font-size:17pt;display:block;line-height:1.35;color:#156e64}
+.hero{position:relative;overflow:hidden;border-radius:3mm;background:#edf4f4;margin:4mm 0;height:125mm}
+.hero img{position:absolute;width:109%;left:-2%;top:-6%}
+.hero span{position:absolute;bottom:5mm;left:5mm;max-width:69mm}
+.kicker{font:bold 11pt/1.2 "DejaVu Sans Mono",monospace;color:#167667;letter-spacing:.07em;margin:6mm 0 2mm}
+.diagram{position:relative;background:#f0f5f5;border-radius:3mm;overflow:hidden}
+.diagram img{width:78%;margin:auto}
+.diagram svg{position:absolute;inset:0;width:100%;height:100%}
+a{color:#0d6960}
+@media print{body{background:white}section{margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head><body>
+<section>
+<header><b>JOY HAND　 /　 FINGER 02</b><span>原型制作手册　　R1.1</span></header>
+<div class="kicker">01　 /　 BENCH PROTOTYPE</div>
+<h1>双自由度拨弦指</h1>
+<p>用一根手指拨响古典吉他第一弦，再抬离、回程，准备下一次触弦。</p>
+<div class="hero"><img src="figures/iso.png"><span class="sub">三维装配示意<br>红色为拨弦腱，黄色为抬离腱。<br>紫色为两个独立的弹性回位件。</span></div>
+<div class="banner"><div><strong>2 × FS90</strong><small>原厂单臂盘 · 位置舵机</small></div><div><strong>10.63 mm</strong><small>标称横扫 · 指端参考点</small></div><div><strong>6.48 mm</strong><small>标称抬升 · 同时向外移 3.97 mm</small></div></div>
+<h3>从一块试装片开始</h3>
+<p>先买两只位置版舵机，按毫米原尺寸打印 00。核对开窗、安装耳、转轴和舵盘孔，再做正式件。先在独立支架上用低张力废尼龙线试拨，最后才接近真琴。</p>
+<div class="warn"><b>验证边界</b>　这是一套待试制设计。已核对数字模型、抽样姿态和控制逻辑，未进行实物打印、通电、音色或耐久测试。图中绳径已放大，螺钉和线束有简化。</div>
+<footer><span>JOY HAND　 •　 拨弦与抬离</span><span>01　/　08</span></footer></section>
+<section>
+<header><b>02　/　打印与装配</b><span>PRINT　 /　 STACK</span></header>
+<h2>两根平行轴，先装 O，再装 P</h2>
+<div class="diagram"><img src="figures/exp.png">
+<svg viewBox="0 0 800 472" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#567782" stroke-width="1.4"><path d="M331 69L222 46H34M473 41H762M370 130H202L163 113H34M430 198L539 161H760M424 255H760M450 315H750M300 322H40M280 398H34"/></g>
+<g fill="#12394a" font-weight="600" font-size="16"><text x="32" y="37">03　指骨</text><text x="641" y="33">04　软垫</text><text x="32" y="105">06　P 隔套 5 mm</text><text x="625" y="152">02　抬离臂</text><text x="630" y="247">A　随动舵机</text><text x="596" y="306">05　O 隔套 3 mm</text><text x="39" y="314">B　固定舵机</text><text x="32" y="390">01　背板</text></g></svg></div>
+<table class="lean"><tr><th>零件 / 各打印 1 个</th><th>包络尺寸（mm）</th><th>摆放与材料</th></tr>
+<tr><td>00　试装片</td><td>54 × 26 × 5</td><td>用与舵机座相同的材料和切片参数</td></tr>
+<tr><td>01　背板　/　02　臂</td><td>115 × 101 × 14　/　142 × 53 × 20</td><td>PLA+ 或 PETG，限位柱朝上</td></tr>
+<tr><td>03　指骨　/　04　软垫</td><td>13 × 86 × 9　/　5 × 17.42 × 9</td><td>硬料 / TPU 95A，宽面贴平台</td></tr>
+<tr><td>05　/　06　隔套</td><td>外径 10，厚 3 / 5，孔径 4.45</td><td>硬料，小件可加外裙边</td></tr></table>
+<h3>装配顺序　从背面到正面</h3>
+<p><b>O 轴</b>　防松螺母、平垫、01 背板、05 隔套、02 抬离臂、平垫、M4×25 螺栓头。<br><b>P 轴</b>　防松螺母、平垫、02 抬离臂、06 隔套、03 指骨、平垫、M4×30 螺栓头。</p>
+<p>先把 04 粘在 03 右侧的斜面，磨平硬软交界的毛刺，按胶品要求固化。两轴从正面穿栓，锁紧到能自由转动，轴向留约 0.1–0.25 mm。无绳时手拨检查全程有无卡点。</p>
+<div class="note">以 0.4 mm 喷嘴、0.16–0.20 mm 层高、4 道壁、35% 填充起步。STL 已摆平，通常无需支撑。按 100% 单件切片，确认首层无象脚。Ø4.30 孔过紧可逐步修整，勿靠缩放整件扩孔。</div>
+<footer><span>FINGER 02　 •　 爆炸图省略螺栓与绳索</span><span>02　/　08</span></footer></section>
+<section>
+<header><b>03　/　腱绳与支架</b><span>ROUTING　 /　 FRONT</span></header>
+<h2>红线在前，黄线在后</h2>
+<img src="figures/routing.svg" style="width:92%;margin:auto">
+<p class="sub" style="margin-top:2mm">图示为中位。O 为背板原点，+Z 朝观察者，平行琴弦。下表中背板点为固定坐标，臂上点用臂水平时的局部坐标。指骨点按 A = 0° 标注，单位 mm。</p>
+<table class="lean"><tr><th>线路</th><th>起点 → 终点</th><th>放线面与作用</th></tr>
+<tr><td style="color:#b53d25">A 主动</td><td>臂上舵盘上孔 (38,20) → 指尾 (86,20)</td><td>盘正面至指骨正面，收紧向右拨</td></tr>
+<tr><td style="color:#926017">B 主动</td><td>固定盘右孔 (62,55) → 臂孔 (62,16)</td><td>盘正面至臂正面，收紧抬起</td></tr>
+<tr><td style="color:#80498e">A 回位</td><td>臂孔 (39,−10) → 指骨下孔 (86,−14)</td><td>臂正面至指骨背面，向左拉回</td></tr>
+<tr><td style="color:#80498e">B 回位</td><td>背板 (−20,42) → 臂尾 (−20,0)</td><td>背板正面至臂背面，拉臂尾上行</td></tr></table>
+<h3>通电回中后再装盘和穿绳，接线见第 5 页</h3>
+<p>朝正面从上方看表盘时，A 单臂指 12 点，B 指 3 点。选距轴约 10 mm 的孔，先装原厂中心螺钉。断电扶住中位，两条主动线各剪约 20 cm，实际悬空约 48 / 36 mm。跨线处不得打结或共用导管。</p>
+<p>绳从表中指定面进孔，另一侧打双止结并拉验，必要时加小挡珠。狭缝内用细引线，避开转动层。先调弹力线到两端都能回位，再收紧主动线到刚好无松弛。留尾复调，确认不磨才剪短。</p>
+<footer><span>FINGER 02　 •　 先看走线面，再看孔位</span><span>03　/　08</span></footer></section>
+<section>
+<header><b>04　/　采购清单</b><span>PARTS　 /　 CNY</span></header>
+<h2>先锁定舵机批次，再打印整套</h2>
+<p>建议选飞特 FEETECH FS90 三线模拟位置版，两轴同型。核对包装含单臂舵盘及中心螺钉。FS90R 是连续旋转型号，无法按本设计复现中位和端点。</p>
+<table class="lean">
+<tr><th>编号</th><th>采购规格</th><th>数量</th><th>估算 / 元</th></tr>
+<tr><td>S01</td><td>FS90，20T / 4.8 mm，原厂短单臂盘</td><td>2 套</td><td>36–90</td></tr>
+<tr><td>F01–02</td><td>M4×25、M4×30 半牙圆柱头内六角</td><td>各 2 支</td><td>4–10</td></tr>
+<tr><td>F03–04</td><td>M4 尼龙锁母、外径 9 平垫、ST2.0×8 塑料自攻</td><td>4 / 8 / 8</td><td>5–14</td></tr>
+<tr><td>F05</td><td>M5 穿栓配平垫螺母，长度按立板定</td><td>4 套</td><td>4–12</td></tr>
+<tr><td>T01</td><td>PE 编织线，UHMWPE，直径 0.35–0.50 mm</td><td>5 m</td><td>8–24</td></tr>
+<tr><td>T02–03</td><td>0.8–1 mm 软弹力线，引线挡珠和扎带</td><td>1 m + 小包</td><td>7–22</td></tr>
+<tr><td>P01–02</td><td>PLA+ 或 PETG，另备 TPU 95A 样料</td><td>120 / 10 g</td><td>8–24</td></tr>
+<tr><td>P03</td><td>与两种材料相容的柔性胶，先试粘</td><td>1 支</td><td>10–26</td></tr>
+<tr><td>E01</td><td>Raspberry Pi Pico RP2040 焊针版，USB 数据线</td><td>1 套</td><td>28–55</td></tr>
+<tr><td>E02</td><td>5 V 3 A 成品稳压电源及匹配低压端子</td><td>1 套</td><td>22–50</td></tr>
+<tr><td>E03–04</td><td>低压自锁开关、2 A 保险及座、常开按钮</td><td>各 1</td><td>14–38</td></tr>
+<tr><td>E05–06</td><td>1000 µF / ≥10 V、22 AWG 供电线、两根舵机延长线</td><td>1 批</td><td>14–36</td></tr>
+<tr><td>R01–02</td><td>独立支架、桌夹、废尼龙线和锚点</td><td>1 套</td><td>37–130</td></tr>
+<tr><td>总计</td><td>按少量采购和线材摊销估算，未询价</td><td>20 个子项</td><td><b>197–531</b></td></tr></table>
+<p class="sub" style="margin-top:2mm">详单见 docs/BOM.csv。未计打印机、电脑、工具、运费和整卷耗材差额。另备卡尺、小锉、内六角扳手、螺丝刀、万用表和护目镜。</p>
+<h3>00 试装片的三个放行条件</h3>
+<ol><li>舵机从正面放入 24 × 13.4 mm 窗，线先穿到背面，输出轴偏右。外壳可自由落座，安装耳不翘起。实物批次差异优先于模型。</li>
+<li>安装耳标称孔距约 27 mm，设计底孔距 27.3 mm，孔径 1.65 mm。先试装两颗自攻螺钉，边缘不裂、不滑牙。偏差过大就修改 CAD 参数重打。</li>
+<li>M4 光杆能穿过两侧的 Ø4.30 试孔，轻转顺畅。测量舵盘孔半径，超过 9–11 mm 参考范围时重新计算行程并复核干涉。</li></ol>
+<footer><span>FINGER 02　 •　 采购价随渠道变化</span><span>04　/　08</span></footer></section>
+<section>
+<header><b>05　/　上电与标定</b><span>WIRING　 /　 TRIM</span></header>
+<h2>先让裸舵机回中，再连接腱绳</h2>
+<img src="figures/wiring.svg">
+<p class="sub" style="margin-top:2mm">数字 19、20、21、23、18 是原版 Pico 的物理脚位。舵机用外部 5 V，控制板用 USB。按实物核对电源正负和信号引脚。舵机电流直接走端子，不从主控或面包板引出。</p>
+<h3>一　空载定中</h3>
+<p>先断电接线，万用表核对极性和输出。Pico 装 MicroPython，用 Thonny 把 control 下的 finger.py、cal.json、phrase.json 放到板上根目录。保持舵盘和腱绳拆下，固定舵机外壳，接通舵机电源。按住按钮，在 REPL 逐条执行。</p>
+<pre>import finger
+finger.jog('A', 0)
+finger.jog('A', 10)
+finger.jog('B', 10)</pre>
+<p>每次从中位出发，参数是相对中位的微秒偏移。面对舵盘，标称加脉宽逆时针。确认两只舵机方向后切断舵机电源，避免转动输出轴，按第 3 页装盘及绑线。A 线束向背后留 S 弯。</p>
+<h3>二　单轴找端点</h3>
+<p>架空并托住抬离臂。先 B 后 A，按 ±10、±20、±30 µs 分步观察。每次只将 cal.json 中一侧边界外扩 10 µs，重新上传后复测。A 三数依次为准备、中位、拨完。B 三数依次为低位、中位、高位。反向时核准线位后可交换该轴两端。</p>
+<div class="warn"><b>三　发现异响、顶柱、松线或持续发热立刻断电。</b> 松开按钮只停发 PWM，机构可能下落。断电前先支撑，避免指尖落在琴面上。验证实际角度、余量及每个端点后，才将 verified 改成 true。测试期间不要把控制程序设成开机运行。</div>
+<footer><span>FINGER 02　 •　 先确认急停有效</span><span>05　/　08</span></footer></section>
+<section>
+<header><b>06　/　定位与动作</b><span>GEOMETRY　 /　 STROKE</span></header>
+<h2>回程前先把指尖带离琴弦</h2>
+<img src="figures/trajectory.svg">
+<p class="sub">横纵坐标比例不同。曲线使用指骨局部点 (−1, −61)，接触余量按整个指尖轮廓另算。图中一弦为静态参考。只有在第 1 段内允许进入弦的截面。</p>
+<table class="lean"><tr><th>阶段</th><th>A 指骨角</th><th>B 臂角</th><th>一弦最小间隙</th><th>二弦最小间隙</th></tr>
+<tr><td>1 拨弦</td><td>−5° → +5°</td><td>0.5°</td><td>−0.40 mm</td><td>2.35 mm</td></tr>
+<tr><td>2 抬离</td><td>+5°</td><td>0.5° → 4.5°</td><td>0.98 mm</td><td>11.33 mm</td></tr>
+<tr><td>3 回程</td><td>+5° → −5°</td><td>4.5°</td><td>5.60 mm</td><td>9.01 mm</td></tr>
+<tr><td>4 下落</td><td>−5°</td><td>4.5° → 0.5°</td><td>1.06 mm</td><td>2.35 mm</td></tr></table>
+<h3>独立安装，只拨最外侧一弦</h3>
+<ol><li>在桌边夹紧立板，四颗 M5 只固定背板左上部，孔中心距 30 × 21 mm。避开背板后方舵机、螺母和活动线束，建议给后部留 25 mm 以上空间。支架应能独立微调高度与横向位置。</li>
+<li>琴弦平行转轴，右侧是空区。相对 O，示例一弦中心 (85.46, −60.22) mm，半径 0.36 mm，二弦向左相距 11.5 mm。先量自己的琴。用低张力仿弦，让指尖全过程高于弦面，先空跑。</li>
+<li>按住按钮执行 <code>finger.single(240)</code>。先抬起、预摆、下降，再拨、抬、回，最后在高位短暂停留。用侧面慢动作录像，逐次下调支架约 0.1 mm，刚好出声就停。初次接触别照搬示例的几何重叠量。</li></ol>
+<div class="warn">抬离刚开始与低位准备时的余量只有约 1 mm。振弦、轴隙和舵机滞后会改变结果。若复拨，先减小入弦量，再排查 B 回差和抬离等待时间。支架、琴弦、软垫和装配误差都需要实测。</div>
+<footer><span>FINGER 02　 •　 404 个样点，静态弦模型</span><span>06　/　08</span></footer></section>
+<section>
+<header><b>07　/　实验与记忆</b><span>LISTEN　 /　 LEARN</span></header>
+<h2>把乐句和执行参数分开保存</h2>
+<p>第一个研究问题很具体。在指尖材料、入弦量和安装位姿固定时，只改变横扫时间，能否稳定分出轻、中、重三档？记录琴弦的声音和失败类型，让实测决定哪组参数对应哪一档。</p>
+<div class="banner"><div><strong>30 次</strong><small>3 种扫时，每种 10 次</small></div><div><strong>2 秒</strong><small>指令间隔，固定录音增益</small></div><div><strong>8 个音</strong><small>留给未参与学习的乐句</small></div></div>
+<h3>1　先单次，再连续</h3>
+<p>分别对 240、180、120 ms 做单次拨弦。确认无碰撞、复拨或持续嗡鸣后，固定麦克风的位置，禁用自动增益和降噪。先录一轮无弦运动，排查舵机噪声。开始新录音后按住按钮执行 <code>finger.study()</code>，录完再多留两秒。</p>
+<h3>2　逐次回听，导出 CSV</h3>
+<p>在电脑打开 legacy/single-axis/start.html，仅使用录音分析区。载入 WAV，输入实际首音时刻和 2 秒间隔。让首音前保留至少半秒安静样本。三十项依次核准，标上干净、复拨、邻弦等结果。这里的轻、中、重先用作三组试验标签。</p>
+<h3>3　由实录生成候选表</h3>
+<p>把实录导出的 pluck-results.csv 和板上同一份 cal.json 放进 Finger2/local 目录。在 Finger2 目录中运行以下命令。输出文件须使用新名字，防止覆盖上次记录。</p>
+<pre>python skill/learn.py local/pluck-results.csv local/cal.json \
+  local/candidate.json</pre>
+<p>每组至少 9 次确认干净。按 20–200 ms 的 RMS 中位数从小到大重新排序，相邻差至少 2 dB，且不小于两组绝对中位差之和。若不达标就停止生成，复查录音、入弦量或单一变量的选择。音频槽偏移不等于控制延迟。</p>
+<h3>4　复核后回放</h3>
+<p>换一次装夹再独立重复 30 次，确认排序与成功率。复核匹配设备和设置后，在候选表中把 approved 改为 true，存为板上 profile.json。先移开琴作空跑，随后按住按钮执行 <code>finger.play()</code>。任何卡顿或擦弦都要先停机。</p>
+<div class="note"><b>能带走的记忆</b>　phrase.json 保存相对起音时刻与力度意图。profile.json 保存实测映射，cal.json 保存这台装置的端点。换机构可以保留乐句，接触方式、控制器和声学映射需重新验证。当前系统只做离线标定和回放。</div>
+<footer><span>FINGER 02　 •　 录音与标定默认仅在本地保存</span><span>07　/　08</span></footer></section>
+<section>
+<header><b>08　/　试验安排</b><span>VALIDATION　 /　 NEXT</span></header>
+<h2>先证明回程不会再碰弦</h2>
+<p>建议把前三个月按下表拆开。每一步都保留失败记录。没有通过一项，就继续修复该项并重测，避免把机构误差带进训练集。</p>
+<table><tr><th>周次</th><th>要解决的问题</th><th>建议的放行条件</th></tr>
+<tr><td>第 1 周</td><td>试装片、舵机方向、断电开关</td><td>两只舵机可装，端子极性正确，断电有效</td></tr>
+<tr><td>第 2 周</td><td>主件、隔套、轴系和独立支架</td><td>徒手往返 20 次，无卡滞、顶柱或明显侧摆</td></tr>
+<tr><td>第 3–4 周</td><td>单路腱绳、端点与空循环</td><td>分批空跑 50 次，检查松绳、线束和发热</td></tr>
+<tr><td>第 5–6 周</td><td>仿弦，再上古典吉他空弦</td><td>仿弦连续 30 次无二次触弦，再靠近真琴</td></tr>
+<tr><td>第 7–8 周</td><td>固定位置录制 30 次扫时试验</td><td>先核对干净率和力度分离，再生成候选表</td></tr>
+<tr><td>第 9–10 周</td><td>拆装一次，独立重复；记录 8 音乐句</td><td>检查排序是否保持，比较等强与渐强渐弱</td></tr>
+<tr><td>第 11–12 周</td><td>改变拨弦位置，验证旧映射的适用范围</td><td>比较旧表和重标定结果，归档失败音与偏差</td></tr></table>
+<h3>常见故障与排查顺序</h3>
+<table class="lean"><tr><td>有动作，无琴声</td><td>先观察指尖和弦的实际高度，排除漏检。每次只改一个变量，避免直接加行程。</td></tr>
+<tr><td>出现两声</td><td>侧拍区分抬离过迟、回程刮弦和舵机噪声。减浅接触，检查绳松量，延长抬后等待。</td></tr>
+<tr><td>三档电平重叠</td><td>固定麦克风和增益，比较无弦噪声。再试不同深度，独立记录实验条件。</td></tr>
+<tr><td>抖动或发热</td><td>立即断电。检查电压跌落、卡轴、预紧过大或打到限位柱，恢复单轴小行程。</td></tr></table>
+<h3>型号依据和限制</h3>
+<p>FS90-C 规格给出 4.8 V 空载 0.12 s / 60°，堵转转矩 1.3 kgf·cm，堵转电流 700 mA。堵转数据仅用于估计边界，连续能力需实测。模拟舵机没有向 Pico 返回实际关节角度，控制器也没有测量指尖接触力。</p>
+<p class="sub">参考　<a href="https://www.pololu.com/product/2818">Pololu 2818 产品页</a>　 /　 <a href="https://www.pololu.com/file/0J1435/FS90-specs.pdf">FEETECH FS90-C 规格书</a>　 /　 <a href="https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html">Pico 官方资料</a>。<br>更多计算、参数含义和复现命令见仓库内的 docs 与 Finger2/check 目录。</p>
+<div class="note"><b>下一版的依据</b>　先看失败发生在哪一段。如果角度总是漂移，优先加关节编码器。如果角度一致而音色离散，优先研究接触面和触觉传感。</div>
+<footer><span>JOY HAND　 •　 设计版 R1.1</span><span>08　/　08</span></footer></section>
+</body></html>
