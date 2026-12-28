@@ -1,4 +1,14 @@
-# Joy Hand · 双自由度拨弦指
+# Joy Hand · 机械手与乐器演奏实验
+
+## ORCA 食指可变刚度试验　0.1
+
+[装配与采购](ORCA_PIP/README.md) · [打印件](ORCA_PIP/STL) · [离线演示](ORCA_PIP/lab.html) · [刚度测量](ORCA_PIP/experiments/README.md) · [来源与许可](ORCA_PIP/NOTICE.md)
+
+使用 ORCA Base v2 的食指近节和末节改制，独立于下方的双轴拨弦指。先用手动调节的拮抗双腱和分段弹簧检验被动刚度。尚未试制。ORCA Hand by ORCA Dexterity, Inc. — CC BY 4.0。
+
+![单关节台架设计图](ORCA_PIP/figures/bench.png)
+
+## 双自由度拨弦指　Finger2 R1.1
 
 第一台样机要做成一件事。**拨响古典吉他最外侧的一弦，抬离，再安静地回到准备位置。** 同一块固定指腹配硬质指尖。A 舵机负责拨弦，B 舵机抬起整根手指。当前版本为 **Finger2 R1.1，待试制**。
 

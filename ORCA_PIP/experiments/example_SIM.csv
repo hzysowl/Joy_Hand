@@ -1,0 +1,5 @@
+mode,level,run,extension_A_mm,extension_B_mm,T_A_N,T_B_N,q_zero_deg,q_minus_deg,q_plus_deg,force_minus_N,force_plus_N,q_release_deg,notes
+single,low,1,2,2,0.7,0.7,0,-1.895,1.895,0.25,0.25,0,SIM
+single,high,1,6,6,2.1,2.1,0,-1.895,1.895,0.25,0.25,0,SIM
+staged,low,1,2,2,0.7,0.7,0,-1.895,1.895,0.25,0.25,0,SIM
+staged,high,1,6,6,3.5,3.5,0,-0.632,0.632,0.25,0.25,0,SIM

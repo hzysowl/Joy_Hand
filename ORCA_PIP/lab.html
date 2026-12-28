@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Joy Hand | 单关节刚度实验</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f1;color:#163746;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif;margin:0 auto;max-width:1060px;padding:26px 20px 40px}h1,h2,h3,p{margin:0}small{color:#11695d;font-weight:700;letter-spacing:.07em}h1{font-size:clamp(22px,4vw,34px);line-height:1.4;margin:9px 0}h2{font-size:18px;margin:0 0 12px}.grid{display:grid;grid-template-columns:1fr 1.18fr;gap:18px}article{background:white;border-radius:13px;padding:22px 24px;margin-top:19px}button{background:#eaf1f1;border:1px solid #c4d4d5;padding:7px 10px;border-radius:6px;color:#184654;cursor:pointer;font:inherit;font-size:14px}button:hover{background:#d9ebe7}button[aria-pressed=true]{background:#11594f;color:white}strong{color:#156a5e}label{display:flex;justify-content:space-between;margin:16px 0 2px}input{width:100%;accent-color:#156a5e;cursor:pointer}aside{background:#e6f2ee;border-left:3px solid #177463;padding:10px 15px;margin-top:16px}.fig{font-size:13.5px;color:#476371}svg{width:100%;display:block;margin:auto}table{width:100%;border-collapse:collapse;margin-top:10px;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dce4e4;padding:7px 3px}th:first-child,td:first-child{text-align:left}.value{font-weight:700;font-size:29px;line-height:1.4;color:#11594f}a{color:#086454}.note{margin:12px 0 0}#result{display:flex;gap:28px;margin-top:10px}#read{min-height:77px}.key{display:flex;gap:7px;flex-wrap:wrap}footer{margin-top:14px;font-size:13px;color:#48656d}@media(max-width:720px){.grid{display:block}article{padding:16px}body{padding:16px 11px}.value{font-size:24px}th,td{font-size:13px}}
+</style></head><body>
+<small>JOY HAND　 /　 ORCA PIP 0.1　 /　 理想模型</small><h1>同一根手指，能否在原地变硬？</h1>
+<p>先把横向力设为零，再分别调节两侧共同伸长量与差动收线量。最后施加同样的力，观察角度变化。所有数值来自模型，页面不会连接电机。</p>
+<div class="grid"><article><h2>01　调节两侧腱绳</h2>
+<div class="key"><button id="two" aria-pressed="true">分段弹簧</button><button id="one" aria-pressed="false">线性对照</button></div>
+<label for="c">共同伸长量 c <b id="cv"></b></label><input id="c" type="range" min="2" max="6" step=".1" value="2">
+<div class="key"><button id="soft">低预紧 2 mm</button><button id="hard">高预紧 6 mm</button></div>
+<label for="d">差动收线量 d <b id="dv"></b></label><input id="d" type="range" min="-.7" max=".7" step=".05" value="0">
+<label for="f">30 mm 处横向力 F <b id="fv"></b></label><input id="f" type="range" min="-.25" max=".25" step=".01" value=".25">
+<div class="key"><button id="zero">卸载</button><button id="reset">恢复示例</button></div>
+<aside class="fig" id="read"></aside></article>
+<article><h2>02　平衡位置和抗扰能力</h2>
+<svg viewBox="0 0 450 217" aria-label="两根腱绳作用在线性拉臂上，偏角经放大">
+<path d="M14 109H435" stroke="#aac2c3" stroke-dasharray="4 4"/>
+<rect x="16" y="27" width="23" height="164" fill="#327a70" rx="5"/>
+<path d="M119 109H255" stroke="#215b6e" stroke-width="44" stroke-linecap="round"/>
+<g id="finger"><path d="M255 109H375" stroke="#e7a845" stroke-width="37" stroke-linecap="round"/><path d="M255 44H295V174H255" stroke="#e7a845" stroke-width="15" fill="none"/><circle cx="363" cy="109" r="6.5" fill="#fff"/><circle cx="255" cy="109" r="11" fill="#224e5b" stroke="white" stroke-width="3"/></g>
+<path d="M28 44H255" id="a" fill="none" stroke="#cf472c" stroke-width="4"/>
+<path d="M28 174H255" id="b" fill="none" stroke="#226ab0" stroke-width="4"/>
+<g font-size="15"><text x="32" y="20" id="ta" fill="#b83922"></text><text x="32" y="205" id="tb" fill="#226ab0"></text><text x="142" y="115" fill="white">固定近节</text></g></svg>
+<p class="fig">角度放大 4 倍。红侧收短为正向，蓝侧相反。</p>
+<div id="result"><div><span class="fig">受力后角度</span><div class="value" id="q"></div></div><div><span class="fig">相对空载偏角</span><div class="value" id="dq"></div></div></div>
+<table><tr><td>空载平衡角</td><td id="qn"></td></tr><tr><td>空载小扰动刚度</td><td id="k"></td></tr></table></article></div>
+<article><h2>03　为什么多加一根弹簧</h2>
+<p>每侧主簧的目标斜率为 0.35 N/mm。第二支路留出 4 mm 空程，拉直后额外提供 0.70 N/mm。低预紧时只用主簧，高预紧时两簧一起工作。</p>
+<table><tr><th>中位 / 每侧</th><th>拉力</th><th>刚度 N·m/rad</th><th>+0.25 N 偏角</th></tr><tr><td>线性 · 2 mm</td><td>0.70 N</td><td>0.227</td><td>1.90°</td></tr><tr><td>线性 · 6 mm</td><td>2.10 N</td><td>0.227</td><td>1.90°</td></tr><tr><td>分段 · 2 mm</td><td>0.70 N</td><td>0.227</td><td>1.90°</td></tr><tr><td>分段 · 6 mm</td><td>3.50 N</td><td>0.680</td><td>0.63°</td></tr></table>
+<p class="fig note">设拉臂为 18 mm，横向力臂为 30 mm。模型按平行腱线计算，忽略摩擦、材料滞回、初拉力和穿孔接触。实际试验要先测每组弹簧的力与伸长关系。把结果记录在 experiments/trials.csv。</p></article>
+<footer>ORCA Hand by ORCA Dexterity, Inc. — CC BY 4.0　·　Joy Hand 单关节衍生实验　·　<a href="https://github.com/orcahand/orcahand_hardware">上游硬件</a>　·　<a href="https://www.dlr.de/en/rm/research/robotic-systems/hands/david-hand">DLR 研究原理</a></footer>
+<script>
+const el=id=>document.getElementById(id),set=(id,x)=>el(id).textContent=x;
+let staged=true;
+function plot(){
+ let c=+el('c').value,d=+el('d').value,F=+el('f').value;
+ const tension=x=>.35*Math.max(0,x)+(staged ? .70 : 0)*Math.max(0,x-4);
+ const solve=f=>{let l=-.088,h=.088;for(let j=0;j<46;j++){let a=(l+h)/2,t=d-18*Math.sin(a);if(18*(tension(c+t)-tension(c-t))+30*f>0)l=a;else h=a}return (l+h)/2};
+ let q=solve(F),q0=solve(0),t=d-18*Math.sin(q),deg=a=>(Math.abs(a)<.000001?0:a*180/Math.PI).toFixed(2)+'°',k=2*.018**2*(staged&&c>4?1050:350)*Math.cos(q0)**2;
+ set('cv',c.toFixed(1)+' mm');set('dv',d.toFixed(2)+' mm');set('fv',F.toFixed(2)+' N');
+ set('q',deg(q));set('qn',deg(q0));set('dq',deg(q-q0));set('k',staged&&c===4?'折点，无唯一切线':k.toFixed(3)+' N·m/rad');
+ set('ta','A　'+tension(c+t).toFixed(2)+' N');set('tb','B　'+tension(c-t).toFixed(2)+' N');
+ set('read',!staged?'线性对照中，增大共同伸长会提高张力，理想刚度保持不变。':c-Math.abs(t)>4?'两侧的第二支路均已拉直。相同外力下，指尖偏移减少。':c+Math.abs(t)<4?'两侧只有主簧受力。试着切到高预紧，并保持同一外力。':'运动触及弹簧切换点，局部斜率可能改变。实测刚度应避开此区间。');
+ for(let [id,z] of [['a',-65],['b',65]])el(id).setAttribute('d','M28 '+(109+z)+'L'+(255+z*Math.sin(4*q))+' '+(109+z*Math.cos(4*q)));
+ el('finger').setAttribute('transform','rotate('+(-4*q*180/Math.PI)+' 255 109)');
+ el('two').setAttribute('aria-pressed',staged);el('one').setAttribute('aria-pressed',!staged);
+}
+for(let r of document.querySelectorAll('input'))r.oninput=plot;
+for(let [btn,fn] of Object.entries({two:()=>staged=true,one:()=>staged=false,soft:()=>el('c').value=2,hard:()=>el('c').value=6,zero:()=>el('f').value=0,reset:()=>{staged=true;el('d').value=0;el('f').value=.25;el('c').value=2}}))el(btn).onclick=()=>{fn();plot()};
+plot();
+</script></body></html>

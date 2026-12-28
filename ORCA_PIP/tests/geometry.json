@@ -1,0 +1,60 @@
+{
+  "STL": {
+    "00_fit": {
+      "paired_edges": true,
+      "triangles": 5092,
+      "bbox_mm": [
+        48.0,
+        22.0,
+        9.15
+      ],
+      "volume_mm3": 5434.39
+    },
+    "01_PP_fixed": {
+      "paired_edges": true,
+      "triangles": 22924,
+      "bbox_mm": [
+        68.0,
+        57.0,
+        25.0
+      ],
+      "volume_mm3": 21268.54
+    },
+    "02_IP_lever": {
+      "paired_edges": true,
+      "triangles": 17730,
+      "bbox_mm": [
+        43.0,
+        52.535,
+        14.0
+      ],
+      "volume_mm3": 7857.19
+    },
+    "03_tension_bar": {
+      "paired_edges": true,
+      "triangles": 3832,
+      "bbox_mm": [
+        72.0,
+        16.0,
+        26.0
+      ],
+      "volume_mm3": 28011.66
+    }
+  },
+  "step_solids": 5,
+  "fixed_max_overlap_mm3": 0,
+  "ip_max_overlap_mm3_by_deg": {
+    "0": 0,
+    "-5": 0,
+    "5": 0,
+    "-4": 0,
+    "4": 0,
+    "-3": 0,
+    "3": 0,
+    "-2": 0,
+    "2": 0,
+    "-1": 0,
+    "1": 0
+  },
+  "scope": "Nominal solid checks only. No wires, springs, fasteners, snap assembly or hardware tests."
+}

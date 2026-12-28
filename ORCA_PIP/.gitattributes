@@ -1,0 +1,2 @@
+upstream/* -text
+upstream/LICENSE whitespace=-blank-at-eof

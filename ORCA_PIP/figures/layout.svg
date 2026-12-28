@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270mm" height="110mm" viewBox="0 0 270 110">
+<title>ORCA PIP 0.1 底板孔位与布线，按实际尺寸打印，核对标尺</title>
+<defs>
+<g id="hole"><circle r="2.3" fill="white" stroke="#14384a" stroke-width=".26"/><path d="M-3 0H3M0 -3V3" stroke="#14384a" stroke-width=".2"/></g>
+<g id="spring" stroke="currentColor" stroke-width=".48" fill="none">
+<path d="M70 0H94L97 -3H100l1 -1.5 2 3 2 -3 2 3 2 -3 2 3 2 -3 2 3 2 -3 2 3 2 -3 2 3 1 -1.5H134L138 0H215"/>
+<path d="M94 0L98 3H104l1 -1.5 2 3 2 -3 2 3 2 -3 2 3 2 -3 2 3 2 -3 2 3 1 -1.5H135L138 0"/>
+<path d="M17 0H60" stroke-width="1.3"/><circle cx="65" r="5" stroke-width=".85"/></g>
+</defs>
+<rect x=".2" y=".2" width="269.6" height="109.6" fill="white" stroke="#9eb1b4" stroke-width=".3"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#163f50" font-size="3.3">
+<text x="8" y="9" font-size="4.4" font-weight="bold">JOY HAND  /  PIP 0.1　　底板定位与走线　　1∶1</text>
+<text x="135" y="9">只钻带十字的 7 孔　•　模板孔 Ø4.6　•　单位 mm</text>
+<rect x="27" y="19" width="16" height="72" rx="2" fill="#b7ded5"/>
+<rect x="166" y="21" width="36" height="68" rx="2" fill="#c9dfe7"/>
+<path d="M165 55H213" stroke="#6a9bae" stroke-width="14" stroke-linecap="round"/>
+<path d="M215 55H253" stroke="#efc88a" stroke-width="13" stroke-linecap="round"/>
+<path d="M215 37H230V73H215" fill="none" stroke="#ecaf50" stroke-width="6"/>
+<path d="M45 55H263M215 26V84" stroke="#5a717c" stroke-width=".25" stroke-dasharray="2 1"/>
+<use href="#hole" x="35" y="26"/><use href="#hole" x="35" y="55"/><use href="#hole" x="35" y="84"/>
+<use href="#hole" x="175" y="29"/><use href="#hole" x="175" y="81"/><use href="#hole" x="193" y="29"/><use href="#hole" x="193" y="81"/>
+<use href="#spring" y="37" color="#c54a2b"/><use href="#spring" y="73" color="#2369a6"/>
+<circle cx="215" cy="55" r="3.4" fill="#23556b"/><circle cx="245" cy="55" r="1.25" fill="#fff" stroke="#915411" stroke-width=".32"/>
+<text x="11" y="16">03　横梁</text><text x="167" y="17">01　固定近节</text><text x="222" y="17">02　活动末节</text>
+<text x="56" y="28" fill="#b03b25">A　试验正向　X = +18</text><text x="54" y="84" fill="#215890">B　反向　X = −18</text>
+<text x="97" y="27">主簧与副簧并联</text><text x="91" y="51">副簧串联引线，增加 4 mm 空程</text>
+<text x="56" y="61">M4 调节环</text><text x="187" y="56.3" fill="white">固定</text>
+<text x="210" y="65">PIP</text><text x="234" y="65">加载点 30</text>
+<path d="M245 44V23L243 26M245 23L247 26" fill="none" stroke="#426276" stroke-width=".5"/>
+<text x="249" y="32">+X</text><text x="260" y="52">+Z</text>
+<path d="M35 92V95H215V86M175 90V95M193 90V95" fill="none" stroke="#385d65" stroke-width=".25"/>
+<text x="32" y="100">−180</text><text x="171" y="100">−40</text><text x="189" y="100">−22</text><text x="214" y="100">0</text>
+<path d="M10 102V106M10 104H60M60 102V106" stroke="#1c4053" stroke-width=".55"/>
+<text x="63" y="105.5">50 mm 校验尺　　按实际尺寸横向打印，检查横纵孔距后再钻孔。手指、弹簧轮廓为示意。</text>
+</g></svg>
