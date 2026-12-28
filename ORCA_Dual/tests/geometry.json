@@ -1,0 +1,86 @@
+{
+  "solids": 55,
+  "meshes": {
+    "09_coupon": {
+      "closed": true,
+      "vol_mm3": 4109.232
+    },
+    "10_deck": {
+      "closed": true,
+      "vol_mm3": 22780.218
+    },
+    "11_post_19": {
+      "closed": true,
+      "vol_mm3": 2205.489
+    },
+    "12_post_24": {
+      "closed": true,
+      "vol_mm3": 2785.881
+    },
+    "13_post_56": {
+      "closed": true,
+      "vol_mm3": 6500.39
+    },
+    "14_spool": {
+      "closed": true,
+      "vol_mm3": 1351.636
+    },
+    "15_idlers": {
+      "closed": true,
+      "vol_mm3": 11423.533
+    },
+    "16_load_mount": {
+      "closed": true,
+      "vol_mm3": 7203.2
+    },
+    "17_fork": {
+      "closed": true,
+      "vol_mm3": 2903.939
+    },
+    "18_magnet": {
+      "closed": true,
+      "vol_mm3": 2883.64
+    },
+    "19_bridge": {
+      "closed": true,
+      "vol_mm3": 6902.459
+    },
+    "20_stop": {
+      "closed": true,
+      "vol_mm3": 2971.305
+    }
+  },
+  "static_pairs": 1485,
+  "ip_deg": [
+    -3.5,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    3.5
+  ],
+  "winding_deg": [
+    -10,
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "overlaps_mm3_over_1e_4": [],
+  "stop_contact_deg": [
+    [
+      -4.051,
+      -4.062
+    ],
+    [
+      4.051,
+      4.062
+    ]
+  ],
+  "limits": "Sampled envelopes only. No wiring, bolts, springs, deflection or physical fit tested."
+}

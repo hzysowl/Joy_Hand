@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="796" viewBox="0 0 1220 796">
+<rect width="1220" height="796" fill="#f6f8fa"/>
+<style>
+text{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#153850}
+.title{font-size:29px;font-weight:bold}.h{font-size:21px;font-weight:bold}.sm{font-size:16px}
+.box{fill:white;stroke:#aabfc8;stroke-width:1.6;rx:10}.p{fill:#155847}.white{fill:white}
+path{fill:none;stroke-width:3;stroke-linejoin:round}.sig{stroke:#24719e}.sw{stroke:#ca5329}.oe{stroke:#85409a}
+</style>
+<text x="38" y="49" class="title">Joy Hand    /    0.2     双路驱动与传感器接线</text>
+<text x="1180" y="46" text-anchor="end">RP2040 Pico   ·   GPIO 编号   ·   各电源共地</text>
+<rect class="box" x="38" y="84" width="206" height="93"/>
+<rect class="box" x="296" y="84" width="219" height="93"/>
+<rect class="box" x="560" y="84" width="232" height="93"/>
+<rect class="box" x="882" y="84" width="300" height="93"/>
+<text x="54" y="119" class="h">5 V  /  4 A 稳压</text><text x="54" y="152">正极串 3 A 保险</text>
+<text x="313" y="119" class="h">常闭自锁急停</text><text x="313" y="152">硬件断开电机电源</text>
+<text x="578" y="119" class="h">继电器 COM → NO</text><text x="578" y="152">3.3 V 高触发模块</text>
+<text x="900" y="119" class="h">VM     受控 5 V 母线</text><text x="900" y="152">就近并联 470–1000 µF / 10 V</text>
+<path class="sw" d="M244 130H296 M515 130H560 M792 130H882 M1030 177V261"/>
+<rect x="38" y="248" width="284" height="430" rx="12" fill="#154961"/>
+<g class="white">
+<text class="white h" x="62" y="285">Pico 1    /    USB 供电</text>
+<text class="white" x="62" y="319">GP15    使能  +  10k 下拉</text>
+<text class="white" x="62" y="361">GP0      TX      经 1k</text>
+<text class="white" x="62" y="404">GP2      DIR    经 1k 至 /OE</text>
+<text class="white" x="62" y="450">GP1      RX</text>
+<text class="white" x="62" y="500">GP8 / 9       SDA / SCL</text>
+<text class="white" x="62" y="543">GP4 / 5       DOUT / SCK</text>
+<text class="white" x="62" y="586">GP6 / 7       DOUT / SCK</text>
+<text class="white" x="62" y="639">GP16    常开按键接 GND</text>
+</g>
+<path class="sig" d="M322 311H357V211H665V177"/>
+<text x="680" y="216" class="sm">IN    模块自带驱动和续流保护</text>
+<rect class="box" x="470" y="251" width="308" height="113"/>
+<text class="h" x="488" y="282">74AHCT1G125  /  VM</text>
+<text x="488" y="313">A ← TX        Y → 100 Ω → DAT</text>
+<text x="488" y="345">/OE 低有效</text>
+<rect class="box" x="470" y="395" width="308" height="76"/>
+<text class="h" x="488" y="424">SN74LVC1G126  /  3V3</text>
+<text x="488" y="454">OE 高有效    Y → RX    A ← DAT</text>
+<path class="sig" d="M322 354H392V305H470 M322 443H470"/>
+<path class="oe" d="M322 397H430V338H470 M430 397V416H470"/>
+<circle cx="430" cy="397" r="5" fill="#85409a"/>
+<rect class="box" x="882" y="261" width="300" height="210"/>
+<text x="900" y="296" class="h">SC09 × 2   /   并接</text>
+<text x="900" y="329">VM、GND、单线 DAT</text>
+<text x="900" y="363">DAT 经 4.7k 上拉至 VM</text>
+<text x="900" y="397">A = ID 1      B = ID 2</text>
+<text x="900" y="441" class="sm">TTL 1 Mbps   /   8N1   /   位置模式</text>
+<path class="sig" d="M778 305H827V447H778 M827 355H882"/>
+<circle cx="827" cy="355" r="5" fill="#24719e"/>
+<path class="sig" d="M322 493H470 M322 536H470 M322 579H470"/>
+<rect class="box" x="470" y="480" width="712" height="136"/>
+<text x="488" y="504">AS5600    0x36   /   3V3    两条 I²C 线各经 4.7k 上拉至 3V3</text>
+<text x="488" y="548">HX711 A   /   80 SPS     A+ 绿   A− 白    E+ 红   E− 黑     →    A 侧 TAL221</text>
+<text x="488" y="591">HX711 B   /   80 SPS     A+ 绿   A− 白    E+ 红   E− 黑     →    B 侧 TAL221</text>
+<text x="470" y="653" class="sm">两块 HX711 的数字电源均为 3V3，模拟电源取保险后、急停前的 5 V。线色以实物为准。</text>
+<path stroke="#c3d0d6" d="M38 700H1182"/>
+<text x="38" y="735" class="h">GP2 外接 10k 上拉至 3V3     ·     逻辑芯片各并 100 nF     ·     禁止 5 V 接入 Pico GPIO</text>
+<text x="38" y="770">图中省略地线与退耦支路。继电器线圈模块用保险后的 5 V。先不接舵机，用表验证断电和电平。</text>
+</svg>
