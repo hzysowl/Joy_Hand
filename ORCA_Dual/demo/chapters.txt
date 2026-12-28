@@ -1,0 +1,34 @@
+;FFMETADATA1
+title=Joy Hand 0.2 · 从拮抗肌腱到吉他拨弦
+artist=Joy Hand
+comment=理想模型及后续动作构想，含合成音频。ORCA Hand by ORCA Dexterity, Inc. — CC BY 4.0. https://github.com/hzysowl/Joy_Hand/tree/master/ORCA_Dual
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=5000
+title=双电机总装
+[CHAPTER]
+TIMEBASE=1/1000
+START=5000
+END=11000
+title=一收一放
+[CHAPTER]
+TIMEBASE=1/1000
+START=11000
+END=18000
+title=同载荷下的刚度对照
+[CHAPTER]
+TIMEBASE=1/1000
+START=18000
+END=23000
+title=单侧腱绳残余伸长
+[CHAPTER]
+TIMEBASE=1/1000
+START=23000
+END=29000
+title=镍钛调节副簧的构想
+[CHAPTER]
+TIMEBASE=1/1000
+START=29000
+END=40000
+title=古典吉他拨弦目标

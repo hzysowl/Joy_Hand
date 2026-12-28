@@ -1,5 +1,7 @@
 # Joy Hand 0.2 · 双电机拮抗食指
 
+[40 秒三维演示](demo/Joy-Hand.mp4) · [交互版下载](demo/Joy-Hand.html) · [演示章节与计算假设](demo/README.md)
+
 **一个 PIP 关节，两只独立收放的舵机。** A 收 B 放，改变指尖角度。A、B 一起收紧，副簧逐步参与承力，改变对外力的抵抗。第一轮目标是在指尖空载角接近不变的情况下，量出两档可重复的刚度。这是固定台架试制设计，尚未打印、通电或在琴上验证。独立抬离和回程还需另一条运动轴。
 
 [总装 STEP](CAD/dual.step) · [新打印件](STL) · [材料与采购](BOM.csv) · [机械装配](docs/ASSEMBLY.md) · [接线与操作](docs/CONTROL.md) · [实验和测试](docs/VERIFY.md) · [Pico 固件](firmware/joy_dual.uf2)

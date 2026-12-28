@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Joy Hand 0.2 · 从拮抗肌腱到吉他拨弦</title>
+<!-- ORCA Hand by ORCA Dexterity, Inc. — CC BY 4.0. Joy Hand modifications include instrumented finger, stand, and drive.
+https://creativecommons.org/licenses/by/4.0/
+@@THREE_LICENSE@@ -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071017;color:#deecf1;font:15px system-ui,sans-serif;display:grid;min-height:100svh;place-items:center}
+main{width:min(100%,1500px,calc((100svh - 145px)*16/9));min-width:min(100vw,700px);margin:auto}
+canvas{width:100%;display:block;aspect-ratio:16/9;cursor:pointer;border-radius:10px}button{font:inherit;cursor:pointer;color:#b7c8cf;background:none;border:none;padding:8px 11px;border-radius:6px}
+button:hover{color:white;background:#20323d}button[aria-current=true]{background:#16383a;color:#80edcf}
+footer,nav{display:flex;align-items:center;gap:10px;margin:10px 0;justify-content:center}footer{font-variant-numeric:tabular-nums}input{flex:1;min-width:40px;accent-color:#62dbb9;cursor:pointer}
+#toggle{background:#75e3c0;color:#082523;min-width:70px;font-weight:bold}a{color:inherit}small{display:block;text-align:center;color:#7e929d;font-size:11px;margin:12px}
+@media(max-width:680px){nav,footer{gap:3px;font-size:12px;flex-wrap:wrap}button{padding:6px}#toggle{min-width:48px}small{font-size:10px}}
+</style>
+<main><canvas width="1440" height="810" id="film" aria-label="一根手指的六段工程演示"></canvas>
+<footer><button id="toggle">播放</button><span id="clock"></span><input aria-label="时间" type="range" min="0" max="40" value="0" step="0.01" id="seek"><button id="vol">开启声音</button><button id="full">全屏</button></footer>
+<nav id="nav"></nav><footer id="lab" style="display:none"><span id="prompt"></span><input id="knob" aria-label="改变试验输入" type="range" step=".001" min="0" max="1"><span id="amount"></span></footer><small>Joy Hand · 工程动画与合成琴声　|　ORCA Hand by ORCA Dexterity, Inc. — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/hzysowl/Joy_Hand/tree/master/ORCA_Dual">改制说明与图纸</a></small></main>
+<script>@@THREE_JS@@</script>
+<script>
+const CAD=@@PARTS@@
+@@SCORE@@
+@@STAGE@@
+@@STORY@@
+</script>
+</html>

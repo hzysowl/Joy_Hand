@@ -2,6 +2,8 @@
 
 ## ORCA 双电机拮抗食指　0.2
 
+[40 秒三维演示](ORCA_Dual/demo/Joy-Hand.mp4) · [交互版下载](ORCA_Dual/demo/Joy-Hand.html) · [演示章节与计算假设](ORCA_Dual/demo/README.md)
+
 [设计和装配](ORCA_Dual/README.md) · [总装 STEP](ORCA_Dual/CAD/dual.step) · [打印件](ORCA_Dual/STL) · [采购表](ORCA_Dual/BOM.csv) · [接线与调试](ORCA_Dual/docs/CONTROL.md) · [Pico 固件](ORCA_Dual/firmware/joy_dual.uf2)
 
 沿用 0.1 的 01、02 和两级弹簧。两只 SC09 分别收放一条腱，AS5600 读关节角，独立称重梁读两侧张力。用于一个关节的角度与刚度试验。尚未实物试制。ORCA Hand by ORCA Dexterity, Inc. — CC BY 4.0。[来源和许可](ORCA_PIP/NOTICE.md)
