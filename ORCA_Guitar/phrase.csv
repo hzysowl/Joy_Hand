@@ -1,0 +1,9 @@
+onset_ms,open_string,finger,accent
+0,1,i,yes
+500,1,m,no
+1000,1,i,no
+1500,1,m,yes
+2000,1,i,yes
+2500,1,m,no
+3000,1,i,no
+3500,1,m,yes

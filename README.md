@@ -1,5 +1,11 @@
 # Joy Hand · 机械手与乐器演奏实验
 
+## 五指右手与古典吉他 · 复现方案
+
+[方案和验收目标](ORCA_Guitar/README.md) · [整机概念图](ORCA_Guitar/whole-view.png) · [对弦近景](ORCA_Guitar/macro-view.png) · [Base 飞特版分盘索引](ORCA_Guitar/plates.csv)
+
+按 ORCA v2 右手建立静态对弦模型。首个目标为食指、中指交替拨一弦。图中支架与吉他为示意，尚未试制。
+
 ## ORCA 双电机拮抗食指　0.2
 
 [40 秒三维演示](ORCA_Dual/demo/Joy-Hand.mp4) · [交互版下载](ORCA_Dual/demo/Joy-Hand.html) · [演示章节与计算假设](ORCA_Dual/demo/README.md)

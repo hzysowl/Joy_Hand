@@ -1,0 +1,63 @@
+{
+  "string_spacing_mm": 10.4,
+  "string_height_over_plate_mm": [
+    10.1,
+    11.0
+  ],
+  "units": "mm",
+  "note": "Skin geometry only. Negative = overlap with undeflected string. No dynamics or self-collision check.",
+  "index": {
+    "ready_gap_to_each_string": [
+      1.44,
+      5.663,
+      14.473,
+      24.361,
+      34.374,
+      44.484
+    ],
+    "near_first_contact_static_poses": 3,
+    "min_gap_to_other_strings_in_these_poses": 2.985
+  },
+  "middle": {
+    "ready_gap_to_each_string": [
+      1.882,
+      6.077,
+      14.85,
+      24.648,
+      34.66,
+      44.744
+    ],
+    "near_first_contact_static_poses": 6,
+    "min_gap_to_other_strings_in_these_poses": 3.572
+  },
+  "ring": {
+    "ready_gap_to_each_string": [
+      7.247,
+      9.87,
+      17.079,
+      26.092,
+      35.626,
+      45.389
+    ]
+  },
+  "pinky": {
+    "ready_gap_to_each_string": [
+      26.52,
+      18.596,
+      13.518,
+      13.49,
+      18.077,
+      25.383
+    ]
+  },
+  "thumb": {
+    "ready_gap_to_each_string": [
+      15.347,
+      10.119,
+      9.339,
+      12.487,
+      16.667,
+      23.756
+    ]
+  }
+}

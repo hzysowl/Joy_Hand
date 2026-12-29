@@ -1,0 +1,51 @@
+﻿盘号,原版盘名,零件名,盘内实例数（不等于实装数量）,右手飞特版建议
+1,BottomTower Toptower DYNAMIXEL (13h),WristStructure_Dynamixel.stl,1,飞特路线跳过本盘
+1,BottomTower Toptower DYNAMIXEL (13h),ForeArmStructure_Dynamixel_TwoFans.stl,1,飞特路线跳过本盘
+1,BottomTower Toptower DYNAMIXEL (13h),WristAdapter_Dynamixel.stl,1,飞特路线跳过本盘
+2,BottomTower Toptower FEETECH (13h),WristStructure_Feetech.stl,1,飞特前臂与腕部 先验舵机壳体与安装耳
+2,BottomTower Toptower FEETECH (13h),ForeArmStructure_Feetech_TwoFans.stl,1,飞特前臂与腕部 先验舵机壳体与安装耳
+2,BottomTower Toptower FEETECH (13h),WristAdapter_Feetech.stl,1,飞特前臂与腕部 先验舵机壳体与安装耳
+3,Spools + Small Parts (0.2mm)(7h),BaseSpool.stl,20,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),SpoolCover.stl,20,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),Ratchet.stl,20,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),CarpalsTeeth.stl,1,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),CableHolder-B.stl,1,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),CableHolder-A.stl,1,共用小件 含备件 按四孔版本核对
+3,Spools + Small Parts (0.2mm)(7h),WristTeeth.stl,1,共用小件 含备件 按四孔版本核对
+4,Skin (TPU),PP-Skin_M-PP-Skin_Skin.stl,2,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),DP-Skin_M-DP-Skin_Skin.stl,3,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),PP-Skin_T-PP-Skin_Skin.stl,1,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),PP-Skin_I-PP-Skin_Skin.stl,1,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),DP-Skin_P-DP-Skin_Skin.stl,1,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),T-DP_Skin.stl,1,TPU快速试装方案 可换对应浇注皮肤
+4,Skin (TPU),PP-Skin_P-PP-Skin_Skin.stl,1,TPU快速试装方案 可换对应浇注皮肤
+5,Carpals Skin (TPU) (L & R),carpals_core_r_skin.stl,1,右手选右侧 TPU掌皮需实物试配
+5,Carpals Skin (TPU) (L & R),carpals_core_l_skin.stl,1,右手选右侧 TPU掌皮需实物试配
+6,Carpals (L & R) (0.16mm)(12h),CORE-L.stl,1,保留右侧掌件
+6,Carpals (L & R) (0.16mm)(12h),CORE-R.stl,1,保留右侧掌件
+6,Carpals (L & R) (0.16mm)(12h),L-Carpals.stl,1,保留右侧掌件
+6,Carpals (L & R) (0.16mm)(12h),R-Carpals.stl,1,保留右侧掌件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-PP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),I-PP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),P-PP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),M-IP.stl,2,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-TP-R.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),I-IP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-DP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),P-IP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-AP-R.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),M-AP.stl,2,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),I-AP-R.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),P-AP.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),M-PP.stl,2,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-AP-L.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),I-AP-L.stl,1,检查R与共用件 跳过左手专件
+7,Finger Parts (L & R)(0.16mm)(9.5h),T-TP-L.stl,1,检查R与共用件 跳过左手专件
+8,Plates + Hulls (OH Board) (0.2mm)(4.5h),HullFront.stl,1,对照实际主板与连接器确认外罩
+8,Plates + Hulls (OH Board) (0.2mm)(4.5h),FanCover_TwoFans_v2.1.1.stl,1,对照实际主板与连接器确认外罩
+8,Plates + Hulls (OH Board) (0.2mm)(4.5h),HullBack.stl,1,对照实际主板与连接器确认外罩
+8,Plates + Hulls (OH Board) (0.2mm)(4.5h),HullBack_CableCover.stl,1,对照实际主板与连接器确认外罩
+9,SidePlate MULTICOLOR (0.2mm)(1h),SidePlate.step,1,外观件 最后处理
+10,CNC Parts (FDM NOT RECOMMENDED!!)(2.5h),FrankaConnector,1,厂方不推荐FDM 核对机械接口并询价加工
+10,CNC Parts (FDM NOT RECOMMENDED!!)(2.5h),SpoolHolder.stl,4,厂方不推荐FDM 核对机械接口并询价加工
+10,CNC Parts (FDM NOT RECOMMENDED!!)(2.5h),SpoolTensioner.stl,2,厂方不推荐FDM 核对机械接口并询价加工
